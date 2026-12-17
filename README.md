@@ -85,15 +85,6 @@ A final comparison table presents the performance of all six model configuration
 6. Execute the remaining cells to train and evaluate the models.
 7. Review the final model comparison table.
 
-## Repository Structure
-
-```text
-Document-Type-Detection-NLP/
-│
-├── Document_type_detection_NLP.ipynb
-├── README.md
-└── .gitignore
-```
 
 ## Project Type
 
