@@ -1,0 +1,1317 @@
+project_id,text,label
+1,The system shall detect SQL Injection and XSS vulnerabilities for a given website or a web application,Intrusion Detection
+1,The system shall analyze the detected vulnerability,Non-Security Requirement
+1,The system shall identify acceptable low false positive rates,Non-Security Requirement
+1,The system shall inspect SSL certificate,Non-Security Requirement
+1,The system shall generate a report of the detected and analyzed vulnerabilities,Non-Security Requirement
+1,The system shall have a friendly user interface for ease-of-use purposes and for a better user experience,Non-Security Requirement
+1,The system shall have a friendly interface design to enhance user’s experience,Non-Security Requirement
+1,The system shall allow parameter inputs to be supplied using different user-friendly input components that are based on Graphical User Interface (GUI) concepts,Non-Security Requirement
+1,The system reports shall be delivered in industry-standard format,Non-Security Requirement
+1,The system shall be able to carefully diagnose the real vulnerabilities when they exist based on conducting formula-based experiments.,Non-Security Requirement
+2,The system shall detect SQL Injection and XSS vulnerabilities for a given website or a web application,Intrusion Detection
+2,The system shall analyze the detected vulnerability,Non-Security Requirement
+2,The system shall identify acceptable low false positive rates,Non-Security Requirement
+2,The system shall inspect SSL certificate,Non-Security Requirement
+2,The system shall generate a report of the detected and analyzed vulnerabilities,Non-Security Requirement
+2,The system shall have a friendly user interface for ease-of-use purposes and for a better user experience,Non-Security Requirement
+2,The system shall have a friendly interface design to enhance user’s experience,Non-Security Requirement
+2,The system shall allow parameter inputs to be supplied using different user-friendly input components that are based on Graphical User Interface (GUI) concepts,Non-Security Requirement
+2,The system reports shall be delivered in industry-standard format,Non-Security Requirement
+2,The system shall be able to carefully diagnose the real vulnerabilities when they exist based on conducting formula-based experiments.,Non-Security Requirement
+3,"The system shall allow cloud user to register and create an account. In the registration process, the system shall capture user details such as user name, id number, email address, mobile number, etc.",Non-Security Requirement
+3,"Upon registration, the system must generate a shared encryption key.",Non-Security Requirement
+3,The system shall allow the user to generate their ECC public and private keys. These keys are to be used for the encryption of the AES encryption key and also for PDP.,Confidentiality
+3,The system shall allow the user to upload and download stored files.,Non-Security Requirement
+3,The system shall provide a platform that allows the user to upload files for storage and also to retrieve the files by downloading them when required.,Non-Security Requirement
+3,The system shall allow secure uploaded files using AES algorithm with a 256-bit key.,Confidentiality
+3,The system shall automatically encrypt the files that will be uploaded by the user for storage using a 256-bit encryption key.,Confidentiality
+3,Allow the user to check the integrity of stored data through the PDP NSR.,Integrity
+3,"The system shall be easy to maintain as it can easily be integrated with other systems, modified or reused on other different platforms,",Maintainability
+3,The system shall be web based and therefore guarantees maximum availability of data to the cloud data owners,Availability
+3,The system shall have clearly defined links and buttons that show the various functionalities that the user may require,Non-Security Requirement
+3,The system shall allow multiple clients to login and save their files to the remote server,Non-Security Requirement
+3,The System shall be a simple to use and attractive website with a clear presentation of elements.,Non-Security Requirement
+3,It must be user friendly and make it easy for the users to navigate through the web materials.,Non-Security Requirement
+3,It must be responsive. The application must not keep the data owners waiting for long time while waiting for it to process their requests and respond.,Non-Security Requirement
+3,It must also be interactive and provides help information to help the clients and give them guidance on how to use the system.,Non-Security Requirement
+3,It must be portable in such a way that it can be usable on different devices with different screen sizes without difficulties.,Non-Security Requirement
+4,"The system shall be used to detect the presence of malware in an Android application, identify possible malware families and classify them accordingly into their families.",Intrusion Detection
+4,The system shall generate a report outlining what effect the malware has done during execution in an isolated environment.,Auditing
+4,The system shall show a report containing detailed results found in files submitted for analysis and will clearly indicate which file is malicious and which one is benign.,Intrusion Detection
+4,The system shall focus on known and unknown malware families with the aim of unearthing newly developed malware which are potentially harmful to the Android applications.,Intrusion Detection
+4,"The application will be available as a standalone application which will be installed on users’ virtual machines and thus will not be affected by network availability,",Availability
+4,The system shall be abstracted from the user and the application has no user interaction hence the chances of users breaking it are very limited,Immunity
+4,"The system shall be designed in such a way that the final product will be user-friendly and very efficient,",Non-Security Requirement
+4,"The system shall be easily transferred to and installed on another platform,",Non-Security Requirement
+4,"The system shall apply a number of methods, such as regular maintenance, to facilitate reliability assurance of the system,",Maintainability
+4,The system shall be capable of producing accurate results through reduced margin of false negatives and false positives,Non-Security Requirement
+5,The system shall allow a member to spontaneously form a group of n signers using group public keys which associate the group members.,Non-Security Requirement
+5,The system shall allow a user to sign a document on behalf of the group using his secret key,Integrity
+5,The system shall allow a whistle-blower to send the message digest (message m + signature ?) using his mobile phone to Zimbabwe Anti-Corruption Commission.,Non-Security Requirement
+5,The Zimbabwe Anti-Corruption Commission then verifies the signature using the group public key so that it will be convinced that it actually came from the organisation without the knowledge of the actual signer,Authentication
+5,"The SAG system shall perform well in the web environments,",Non-Security Requirement
+5,The system shall adapt to all types of application.,Non-Security Requirement
+5,The system shall be user friendly.,Non-Security Requirement
+5,"The system shall be easy to transfer to another environment, including install ability",Maintainability
+6,The system shall create an environment for embedding and extracting the watermark from an image.,Non-Security Requirement
+6,The system shall also provide a section for verification in the sense that if an image is said to have a watermark it should be able to detect and display the watermark.,Non-Security Requirement
+6,The system shall allow an author who desires to protect his/her work from unauthorized use to upload an image with his/her visible digital watermark along with the registration number,Non-Security Requirement
+6,The system shall allow the administrator to embed the invisible digital watermark whenever an author submits his /her piece of art,Non-Security Requirement
+6,The system shall allow verification of watermarked image which is submitted twice or more by different authors to protect the owner’s copyrights,Integrity
+6,The system shall apply the principle of authentication by notifying if there is a watermark on the image or not,Authentication
+6,The digital watermark system is compatible with all the operating systems,Non-Security Requirement
+7,The system shall be able to take face pictures of a suspect,Non-Security Requirement
+7,The system shall be able to save taken pictures into the database,Non-Security Requirement
+7,The system shall optionally allow the user to destroy the suspect’s details files or save them for future records in a secure database,Non-Security Requirement
+7,The system shall be able to match current picture with database pictures,Non-Security Requirement
+7,The system shall be able to retrieve criminal records from the database based on pictures taken,Non-Security Requirement
+7,The system shall utilize a centralized database,Non-Security Requirement
+7,"The speed of searching, comparing and matching the pictures in the database is determined by the algorithm used",Non-Security Requirement
+7,"The system shall have independent classes for databases so they can be maintained, tested and system improvements can be done easily",Maintainability
+8,The system shall be able to listen for any port scan on university WIFI network.,Intrusion Detection
+8,The system shall be able to block internet connection to the computer doing port scanning.,Immunity
+8,The system shall be able to push warning script to the rogue node.,Non-Security Requirement
+8,The system shall be able to check netstat and recent network connections to see if rogue node is a victim of pivoting and if so trace the attacking machine.,Intrusion Detection
+8,The system shall be able to Recover unique identifiers of the node which was used to generate the node s unique ID/fingerprint upon registration when the owner entered/joined the university with it,Non-Security Requirement
+8,The system shall be able to note hostname of rogue node as well as the SSID of the network it is connected to so as to know from which section on campus is the attack being done.,Intrusion Detection
+8,The system shall be able to check with students laptop and university PC register and search for device matching the rogue node and corresponding student and student personal details.,Non-Security Requirement
+8,The system shall be able to display message on rogue note screen warning the student by name that port scanning is not allowed and this is automatically added to the student s record if such an offence is repeated more than once.,Non-Security Requirement
+8,The system shall be able to generate monthly reports which can be viewed by network admin when necessary.,Non-Security Requirement
+8,"The software is relatively fast to most GUI soft wares, this is because it will contain some low-level code running in the background",Non-Security Requirement
+8,The system shall allow background processes to monitor for any scan and relay information to the registry about any unusual activities,Intrusion Detection
+8,The system shall allow 2 seconds to fetch student details from the database,Non-Security Requirement
+8,"The system shall look at port scanning only on the host it will be deployed on, this will devote all the listen to one part of the many policies in a computer",Non-Security Requirement
+8,The system shall be updated with patches and newer versions when required,Maintainability
+8,The system shall need some adjustments for it to work on Linux platform but it shall be installable on windows without any other adjustments needed,Non-Security Requirement
+8,The system shall be delivered with a user manual and once installed the software is easy to run,Non-Security Requirement
+8,The system shall allow the administrator to log in and set the software to run and give desired alerts from PCs scanning the server,Non-Security Requirement
+8,The system shall be able to detect an approaching figure.,Non-Security Requirement
+8,The system shall be able to input digits and display the punched digits.,Non-Security Requirement
+8,The system shall be able to authenticate pin entered.,Authentication
+8,The system shall be able to open the door when the pin is correct,Authorization
+8,The system shall allow the buzzer to ring if 3 consecutive wrong attempts are made.,Non-Security Requirement
+8,The system shall allow GSM to send an SMS alert message when 3 consecutive wrong attempts are entered,Non-Security Requirement
+9,The system shall allow a short time to respond to a command to encrypt and decrypt data.,Non-Security Requirement
+9,The system shall allow high throughput – high rate of processing the work and the services of the user.,Non-Security Requirement
+9,The system shall allow high availability of the application whenever the user needs it so a recovery module will be set in case of loss of the mobile phone.,Availability
+9,The system shall allow short data transmission between the computer and the smart phone over Bluetooth.,Non-Security Requirement
+9,The system shall allow the Bluetooth data lock systems to produce the same repeated results,Non-Security Requirement
+9,"The system shall allow that if the mobile phone is not present, some authentications are done by the user to obtain access to the system",Availability
+9,The system will be able to execute properly on any windows platform,Non-Security Requirement
+9,The system shall employ encryption technics at the database side and use HTTPS when accessing networked resources over the internet,Confidentiality
+9,The system shall be portable as long as there is internet connectivity,Non-Security Requirement
+10,The system shall send child SMS to parent device,Non-Security Requirement
+10,The system shall forward child SMS/MMS to an email account,Non-Security Requirement
+10,The system shall send phone call notifications of child device as SMS,Non-Security Requirement
+10,The system shall forward phone call notifications of child device to an email account,Non-Security Requirement
+10,The system shall be able to request for phone location by a SMS of parent device,Non-Security Requirement
+10,The system shall be able to record phone call in audio file forwarded with notification if parent asked for those (forward by email only),Non-Security Requirement
+10,The system shall be able to send phone location with a time period,Non-Security Requirement
+10,The system shall be able to forward pictures,Non-Security Requirement
+10,The system shall be able to send a random screen shot of videos played in phone (forward by email only),Non-Security Requirement
+10,The system shall be able to remotely start/stop mic record with keyword in SMS and forward the audio file by email,Non-Security Requirement
+10,The system shall be able to access contacts list in child device,Non-Security Requirement
+10,The system shall be able to disable/Enable applications list with keyword in SMS,Non-Security Requirement
+10,The system shall be able to keep reminders about a child,Non-Security Requirement
+10,The system shall be able to filter harmful websites against URLs’ of known harmful websites. Access to known harmful websites shall not be permitted.,Immunity
+10,"The system-+ shall be able to collect and analyse data that the child is typing and if it captures certain keywords or a continuous sequence of expletives, it should send an alert through text to the parent’s smartphone.",Non-Security Requirement
+10,The system shall prevent any applications from being installed or uninstalled,Non-Security Requirement
+10,The system shall be able to generate and send periodic logs the parent’s smartphone,Auditing
+10,The system shall be up and running all the time since its checking or monitoring the child’s behavior and prevent any media from being sent or received using Bluetooth,Availability
+10,The system shall allow a user who has a functional account with the Twitter platform to create an application to access tokens.,Non-Security Requirement
+10,The system shall be able to connect to Twitter Streaming API.,Non-Security Requirement
+10,The system shall be able to extract raw data from Twitter in real time.,Non-Security Requirement
+10,The system shall be able to pre-process the unstructured data into meaning information and match with existing keywords in database.,Non-Security Requirement
+10,The system shall be able to apply a classification algorithm for classification of the processed tweets matching with the labeled tweets in the tweet corpus.,Non-Security Requirement
+10,The system shall be used on any device that meets the specified hardware and software requirements,Non-Security Requirement
+10,The system will be used by government officials to bring relevant information to the user unlike the normal web search where web information retrieval is difficult as hundreds of irrelevant documents are returned in response to a search query.,Non-Security Requirement
+11,The system shall sync with a major international Bitcoin exchange for real time exchange prices.,Non-Security Requirement
+11,The system shall provide currency calculator for Bitcoin conversion to USD.,Non-Security Requirement
+11,The system shall provide an escrow (PayNow linked to Zimbabwean commercial banks and mobile money platforms) that locks USD until confirmation from seller.,Authorization
+11,The system shall provide web of trust reputation statistics,Non-Security Requirement
+11,The system shall capture and store all transactions.,Non-Security Requirement
+11,The system shall manage user profiles.,Non-Security Requirement
+11,The system shall enable Bitcoin transaction processing,Non-Security Requirement
+11,The system shall be able to sync with other exchange platforms for exchange prices.,Non-Security Requirement
+11,The system shall ensure that interaction between user and application has a minimum lag time,Non-Security Requirement
+11,The system shall allow for a safe fail whenever there is a fault.,Survivability
+11,"The system shall provide maturity, fault tolerance and recoverability in the face of a fault.",Survivability
+11,The system shall comply with the anti-money laundering guidelines of Zimbabwe.,Non-Security Requirement
+11,The system shall be easy to use and user friendly.,Non-Security Requirement
+11,New exchange interfaces should be easily integrated into the already existing system without modifying core functionality of the product software.,Maintainability
+12,The system shall allow a member to spontaneously form a group of n signers using group public keys which associate the group members.,Non-Security Requirement
+12,The system shall allow a user to sign a document on behalf of the group using his secret key,Integrity
+12,The system shall allow a whistle-blower to send the message digest (message m + signature ?) using his mobile phone to Zimbabwe Anti-Corruption Commission.,Non-Security Requirement
+12,The system shall allow the Zimbabwe Anti-Corruption Commission to verify the signature using the group public key so that it will be convinced that it actually came from the organisation without the knowledge of the actual signer,Authentication
+12,The system shall be able to perform well in the web environments.,Non-Security Requirement
+12,The system shall adapt to all types of application.,Non-Security Requirement
+12,"The system shall provide maturity, fault tolerance and recoverability despite the challenges of balancing development time.",Survivability
+12,The system shall be easy to use and user friendly.,Non-Security Requirement
+12,The system shall ensure good performance and resource behaviour by measuring the static quality attributes of the application to predict potential operational performance bottlenecks and future scalability problems.,Non-Security Requirement
+12,"The system shall ensure easy maintainability by enforcing best practices in documentation, applying complexity avoidance strategy, and following basic programming practices.",Maintainability
+12,The system shall be easily transferred to another environment with install ability.,Non-Security Requirement
+13,The system shall monitor motion through cameras.,Non-Security Requirement
+13,The system shall retain video logs that only have motion.,Auditing
+13,The system shall report motion and alert the responsible parties after analyzing the conditions without the aid of external motion detection sensors.,Non-Security Requirement
+13,The system shall have a moderate to high performance owing to limited resource use by using programmer initiated garbage collection for cases where the compiler might produce inefficient code.,Non-Security Requirement
+13,The system shall only use multithreading sparingly in order to increase performance system without slowing down lower end hardware.,Non-Security Requirement
+13,The system shall be user friendly with a very small learning curve.,Non-Security Requirement
+13,The system’s intuitive design of the interface will make operating the software easy and quick.,Non-Security Requirement
+13,The system shall provide a detailed manual of use in case the learning curve proves too steep for some users.,Non-Security Requirement
+13,The system shall be deployable across any system with the correct version of python and its corresponding dependent nonstandard libraries. But easier if packaged using Fladesk,Non-Security Requirement
+13,The system shall be maintainable by enforcing modularity which makes the system components loosely coupled such that they can be modified independently and then reintegrated into the system.,Maintainability
+13,The system shall maintain a strict documentation including comments in the source code so as to make the code easy to modify and debugging.,Maintainability
+14,"The system shall allow Network traffic monitoring in real-time by capturing incoming and outgoing TCP, HTTP(S) and TLS web traffic, in order to correlate it with configured cryptojacking blacklist.",Intrusion Detection
+14,"The system shall analyse TCP, HTTP(S) and TLS web traffic, to detect network connections to known cryptocurrency mining pools or service providers such as BTC.com and coinhive.com",Intrusion Detection
+14,"The system shall create a snapshot of the user’s usual average CPU utilization percentage, in order to subsequently be used as a basis for comparison, enabling the detection of the tremendous CPU load increase caused by cryptojacking.",Non-Security Requirement
+14,"The system shall monitor CPU usage to detect spikes caused by cryptojacking by constantly reading the computer’s current CPU utilization percentage and compare it to the CPU usage baseline, and detect the extreme spikes or deviations from the usual.",Intrusion Detection
+14,The system shall produce a pop-up notification reporting the detected cryptojacking activity.,Non-Security Requirement
+14,The system shall automatically send email alerts of detected cryptojacking activity.,Non-Security Requirement
+14,"The system shall allow the user to set an email-change password, so that it will subsequently be requested when attempting to change the set user’s email address.",Authentication
+14,The system shall allow the cryptojacking application to be terminated unless the user explicitly selects to ignore the cryptojacking application.,Immunity
+14,"The system shall enable the detected cryptojacking domain or application to be logged, along with the date and time of detection.",Auditing
+14,"The system should be able to detect cryptojacking quickly, in a timely-manner.",Non-Security Requirement
+14,The system should not consume significantly high CPU resources.,Non-Security Requirement
+14,The system should perform with minimal CPU overhead.,Non-Security Requirement
+14,"The system should be easy to use, even by general users, with a user-friendly interface.",Non-Security Requirement
+14,It should be easy to learn and understand how to effectively use the system,Non-Security Requirement
+14,The system should be reliable in detecting known cryptojacking malware activity.,Intrusion Detection
+14,The system should be compatible with computer systems running the Microsoft Windows operating system,Non-Security Requirement
+14,"The system should preserve the user’s privacy by not publishing the monitored network traffic, and not exposing the user’s registered email address.",Confidentiality
+14,The system should ensure only the authorized user is able to change the registered email address for receiving cryptojacking alerts.,Authorization
+14,The system should offer password strength measuring capability to suggest password security improvements to the user.,Non-Security Requirement
+14,The system should not violate laws by not infringing the privacy of sensitive user information and intellectual property rights.,Confidentiality
+15,The system shall use a two-way authentication system by combining keyboard activities and mouse movement biometrics to improve security.,Authentication
+15,The system shall capture user’s keyboard typing pattern and mouse movement pattern during registration.,Non-Security Requirement
+15,The system shall enable unique features to be extracted using datasets.,Non-Security Requirement
+15,The system shall learn the user’s unique pattern using Naïve Bayes algorithms and store the template in the database.,Non-Security Requirement
+15,The system shall allow that the features be extracted when the user logs in and a similarity match done to check the authenticity of the user and if a match is successful the user will be granted access or denied in the event of a mismatch.,Authentication
+15,"The system shall allow that the performance of the application in terms of throughput, response time be checked at different intervals after deployment by the customer support team.",Non-Security Requirement
+15,The system shall allow for operation at all times.,Availability
+15,The system shall be put under several tests such as stress testing such that there will be no errors in verifying the user.,Non-Security Requirement
+15,The system shall ensure that the downtime of internet will not affect its availability as any user can still be granted or denied access to the system.,Availability
+15,The system shall circumvent the electricity power cuts challenges by the use of UPS (uninterrupted power supply).,Availability
+15,The system shall be able to distinguish the legitimate user from an illegitimate one by the use of unique behavioral biometrics,Authentication
+15,The system shall ensure that confidential information can only be accessed to the right individuals.,Authorization
+15,The system shall be easy to maintain since the application has a clear separation of its database and logic code making it easy to sandbox the system and maintain it without affecting the whole system.,Maintainability
+15,The system shall be maintained through frequent updates.,Maintainability
+15,"The system shall be built to be compatible with many operating systems such as windows, android and linux.",Non-Security Requirement
+16,The system shall perform verification to determine user and access rights.,Authorization
+16,The system shall keep logs for every operation made by the user for audit trailing commitments.,Auditing
+16,The system shall give an update of balance left after every toll deduction by SMS reporting,Non-Security Requirement
+16,The system shall allow adding of a new user and updating current ones.,Non-Security Requirement
+16,The system shall be able to show all the business units that are registered afore user make a selection,Non-Security Requirement
+16,The system shall be able to create reports from activity in the system.,Non-Security Requirement
+16,The system shall allow for the tolling sms to be sent with a latency of not more than an hour from such an action.,Non-Security Requirement
+16,The system shall allow a user to access data or resources in an indicated location and in the right format at all times.,Non-Security Requirement
+16,"The system shall have a modular design catering for corrective, perfective, adaptive and preventive maintenance.",Maintainability
+16,The system shall be portable and easy to relocate from one computer environment to another.,Non-Security Requirement
+17,The system shall allow entering the name of the individual whose details and PII are to be searched.,Non-Security Requirement
+17,The system shall allow the web application access to the social sites public profiles,Non-Security Requirement
+17,The system shall allow Selenium scraping an individual’s personally identifiable information.,Non-Security Requirement
+17,The system shall allow extraction of the personally identifiable information.,Non-Security Requirement
+17,The system shall display the personally identifiable information on a graphical user interface.,Non-Security Requirement
+17,"The system shall be designed to have a short response time to opening the web application, requesting user details and uploading the personally identifiable information onto a profile.",Non-Security Requirement
+17,"The system shall have a high rate of processing of the work and the services of the user. This means if a person’s details are requested, the request should be processed and results displayed without much delay.",Non-Security Requirement
+17,"The system shall provide access whenever the user needs to check publicly available records of an individual, they should be able to do so since social media details are always available",Availability
+17,The system shall offer a short time for data transmission between social network site and Selenium.,Non-Security Requirement
+17,The system shall have a high usability through an easy to use GUI in which a user will only enter a search query since Selenium will be communicating with the social media site.,Non-Security Requirement
+17,The system shall have a small learning curve for users to get accustomed to the application.,Non-Security Requirement
+17,The system shall make it easy to trace an individual’s activities after a crime has taken place.,Auditing
+17,"The system shall access personally, identifiable information to allow investigators to be able to reconstruct a criminal event after it happens, thereby securing the evidence.",Auditing
+17,The system shall access a profile from which the PII is scraped and displayed on the graphical user interface.,Non-Security Requirement
+18,The system should be able to generate USSD codes for the transaction.,Non-Security Requirement
+18,The system should be able to send the messages to the target number.,Non-Security Requirement
+18,The system should be able to secure the messages by encrypting them.,Confidentiality
+18,The system should keep history of the transactions in a secure database.,Confidentiality
+18,The system should restrict password attempts to three only.,Authentication
+18,The system should comply with laws governing the technology to be used,Non-Security Requirement
+18,The system should be able to terminate transaction after ninety seconds of no response.,Non-Security Requirement
+19,The system should be able to carry out authentication of the user through user name and password,Authentication
+19,The system shall allow a user to have a functional account on the enterprise application,Non-Security Requirement
+19,A classification algorithm should be applied to determine the probability of a claim being fraudulent,Non-Security Requirement
+19,The system should flag a claim whose score exceeds the threshold,Non-Security Requirement
+19,The system shall be accessible to users via HTTPS web portal,Confidentiality
+19,System should allow users to download reports.,Non-Security Requirement
+19,The system shall be able to function as desired all the time.,Availability
+19,The proposed system’ logistics are easily accessed hence its availability is guaranteed when and as required.,Availability
+19,The information entered is only altered by the user upon authentication being done to verify.,Integrity
+19,The manner in which the system functions should be easy and direct for the users of the system.,Non-Security Requirement
+19,The system should have a very fast response time to user’s actions.,Non-Security Requirement
+19,Permissions to access the system data should only be altered by the system’s data administrator.,Integrity
+19,The system should time out after a set period of inactivity,Authentication
+19,The system should be able to enforce privacy of data by encryption of data during transmission.,Confidentiality
+19,The proposed system can perform well in the web environments and also with huge files.,Non-Security Requirement
+19,The system shall allow multiple clients to login and save their files to the remote server concurrently.,Non-Security Requirement
+19,The system shall be easy to use given that the interface actions and elements are to be consistent,Non-Security Requirement
+19,The system should ensure that error messages are communicate to the user or admin.,Non-Security Requirement
+19,The system shall ensure that actions which cannot be undone are to request confirmation before they are effected.,Non-Security Requirement
+19,The proposed system shall provide access permissions for application data may only be changed by the system’s data administrator and data stored in the database to be hashed.,Integrity
+19,The system shall ensure encryption of data during transmission.,Confidentiality
+19,The system shall enforce security through the use of password protected user accounts,Authentication
+19,The system shall ensure that the way the interface operates should not be vague but should be designed so that users can easily run tasks,Non-Security Requirement
+19,The system shall ensure that the interface moves swiftly in pace with user’s mouse clicking and having where possible.,Non-Security Requirement
+19,The system shall ensure that the interface is user-friendly to avoid human errors credited to poor user interface quality.,Non-Security Requirement
+20,The system shall allow users to enter their usernames and passwords.,Authentication
+20,The system shall ensure that the login password is stored in encrypted format.,Confidentiality
+20,"The system shall be able to detect whether the input credentials are authentic, then accept or else reject if the credentials are incorrect.",Authentication
+20,The system shall allow the user to be directed to the options page or back to the login page for retrial.,Authorization
+20,This system provides functionality of verifying user’ login credentials against the ones stored in the system.,Authentication
+20,System shall allow user input of Licence number/National I.D Number/Registration Number.,Non-Security Requirement
+20,"The system shall be able to determine whether the login credentials are valid or not, and search for matching results of the particular licence owner, or vehicle information.",Authorization
+20,"The system shall ensure that if login credentials are valid, the flow control of the user logging in will pass into the system, otherwise it directs the user back to the login page, and if no information is found, the user should input another licence number, or vehicle registration number.",Authentication
+20,The system shall allow the user to create an account on the system and logs in using fingerprint.,Authentication
+20,The system shall allow the user to input the Licence number/national I.D Number of the driver in the system,Non-Security Requirement
+20,The system shall allow the user to capture Vehicle Registration Number using camera,Non-Security Requirement
+20,The system shall allow Fingerprint Verification of the Licence Owner,Non-Security Requirement
+20,The system shall allow the user to extract the Registration Number,Non-Security Requirement
+20,The system shall allow the user to query the database,Non-Security Requirement
+20,The system shall display the profile of licence owner,Non-Security Requirement
+20,The system shall be able to close the session,Non-Security Requirement
+20,The system shall provide storage of all important information in a secure database,Confidentiality
+20,The system shall provide access to sensitive information only to the privileged  user,Authorization
+20,The system shall have the ability of scanning imagines of vehicle registration numbers and undergo pattern recognition for database matching,Non-Security Requirement
+20,"The system shall display the licence owner’s profile, and the vehicle information",Authorization
+20,"The system should be easy to maintain such that the modules should easily interact effectively and in case of failure, a re-initialization of the program is recommended.",Maintainability
+20,The system should be very portable due to the software application which will be installed on a mobile device.,Non-Security Requirement
+20,The system software shall be based on web and has to be run from a web server that interacts with the software installed in the mobile device,Non-Security Requirement
+20,The system software shall take initial load time depending on internet connection strength which also depends on the mobile device from which the system is run.,Non-Security Requirement
+20,The performance shall also depend upon the hardware components of the device in which the system is installed.,Non-Security Requirement
+20,The system should be easy to use by users.  Online help facilities should be available to help user to perform their online activities,Non-Security Requirement
+20,The system shall automatically store credential information in a central database,Confidentiality
+20,The system shall prompt for a password to log in to access the services,Authentication
+20,The system shall use a secure path of sending all the useful credentials to the platform,Confidentiality
+20,The system shall never display a user’s password.  It shall always be echoed with special characters representing typed characters.,Confidentiality
+20,The user interface for the software shall be compatible to any android mobile device by which the user can access to the system.,Non-Security Requirement
+21,The system should be able to capture windows log files independent from the Window Operating System,Non-Security Requirement
+21,The system should use hmac to maintain integrity of the log files and detect when file has been modified using the technology,Integrity
+21,The system shall be able to use PGP to maintain security of the log files,Confidentiality
+21,The system should be able to analyse the captured logs using a visual approach,Non-Security Requirement
+21,The system should be able to produce an audit report summary to send to the user of the system.,Auditing
+21,The system shall take a short time to respond to a command to encrypt and decrypt data,Non-Security Requirement
+21,The system shall have high throughput which is high rate of processing the work and the services of the user,Non-Security Requirement
+21,The system shall provide availability of the audit report to users,Auditing
+21,The system shall offer a short data transmission time between the target machine and big server,Non-Security Requirement
+21,The system shall provide a user-friendly interface that can be used by auditors without any technical challenges,Non-Security Requirement
+21,The system’s interface will include a clear and easy to interpret dashboard that has all the information needed about the securely captured logs.,Non-Security Requirement
+21,The system shall allow log capture to be a background process making the auditor’s job much easier.,Auditing
+21,The system uses HMAC to maintain integrity of log files.,Integrity
+21,The system through pgp will incorporate both symmetric key and public key cryptography to ensure confidentiality of the log files during transmission.,Confidentiality
+21,The system shall allow users to have their own user specific key that is generated by the machine and has been added to the list of keys for the MAC generation process,Authentication
+21,The system shall ensure the exchange of data is between some target host computers on the same network and web-based application software.,Non-Security Requirement
+21,The system shall enable specific logs from the computers to be captured and faultlessly interfaced with the web-based application with the help of security mechanism including HMAC and PGP.,Auditing
+21,The system shall ensure that a secure and effective interface is established to reduce the affiliated risk of errors from inaccurate data formats.,Integrity
+21,"The system shall ensure that the originator of the log files that are required, recognizing the data items and data structures that are necessary for exchange.",Auditing
+21,The system shall enable implementation of clear secure data exchange protocols and document the interfaces and the protocols being utilized.,Confidentiality
+22,The system shall allow a user to create and load an image,Non-Security Requirement
+22,The system shall facilitate case management for ZRP,Non-Security Requirement
+22,The system shall enable a user to find web history of a machine,Non-Security Requirement
+22,The system shall show Logs investigator activity,Auditing
+22,The system shall allow for easy maintenance.,Maintainability
+22,The system make use of stored procedures,Survivability
+22,The system shall be able to perform well in the web environments in terms of responsiveness and stability under a heavy workload.,Non-Security Requirement
+22,The system shall be able to adapt to all types of applications,Non-Security Requirement
+22,The system shall have a higher probability of failure-free operation for a specified period of time in a specified environment.,Non-Security Requirement
+22,"The system shall provide maturity, fault tolerance and recoverability.",Survivability
+22,The system shall offer ease of use and learnability and shall be user-friendly.,Non-Security Requirement
+22,The system shall be based on a client-server architecture hence resources are to be obtained from two difference sources at any given point increasing efficiency in resource utilization and also reduction in system bottlenecks.,Non-Security Requirement
+22,This system will be easy to maintain as it will be deployed with the documentation associated with it including code snippets which allows the project to be transferable to another maintenance or updating.,Maintainability
+22,"The system shall be accessible through the use of web interface, and the service can be accessed through different platforms namely Windows, Linux, Android or Mac OS to name just but a few.",Non-Security Requirement
+23,"The system should offer a secure single sign-on platform, which will give access to different application that the user is entitled to access.",Authorization
+23,The system shall allow user validation to be done during login to ensure that the user is who they claim to be,Authentication
+23,The system shall allow that the user only has access to his or her permitted data.,Authorization
+23,The system shall allow general users to only have access through the user interface.,Non-Security Requirement
+23,The system will have consistent interface formats and button sets for all forms in the application,Non-Security Requirement
+23,"The system shall have a form based interface for all data entry and viewing formats, and will generate reports that are formatted in a table and that should look like the existing manual report formats for use friendliness.",Non-Security Requirement
+24,The system shall have fault tolerance and shall have ability to do a  safe exit of the program if a problem is encountered,Survivability
+24,The system shall allow the user to access the start menu screen,Non-Security Requirement
+24,The system shall allow the user to view the paired devices at any time,Non-Security Requirement
+24,The system should be useful to enhance with further technology in future to improve its features compared to the existing system.,Non-Security Requirement
+24,The system should be able to perform in all independent paths that all the logical conditions are satisfied,Non-Security Requirement
+24,The system should pertain to all the situations so that it can be recoverable in any error conditions.,Survivability
+24,The system should work all the time and provide a means to handle errors with little or no input from the user.,Availability
+24,The data provided by the system should be validated and verified were possible.,Integrity
+24,The system should be maintained properly so that it should be able to resolve any data conflicts and sustain at any condition.,Maintainability
+24,The program coding should be well documented and laid out particularly to facilitate future upgrades and additional features being added at a later date.,Maintainability
+24,The software should be easy to use with little training or experience,Non-Security Requirement
+24,The system should be able to carry out each task requested by the user as quickly as possible,Non-Security Requirement
+24,The system should be developed with future upgrades and additional functionality being added to a later date,Maintainability
+24,The system should be able to provide data for the current maximum number of tags presently two thousand for a period of thirty days in whatever format the user decides,Maintainability
+24,The system should operate with the minimum adequate resource levels to ensure that it performs at a level acceptable to the user’,Non-Security Requirement
+24,The system shall adhere to HCI standards.,Non-Security Requirement
+25,The system shall allow every type of file to be entered for analysis,Non-Security Requirement
+25,The system shall display interfaces describing operations performed during processes,Non-Security Requirement
+25,The system shall show descriptions of work-flows and stages as outlined in the sequence diagram,Non-Security Requirement
+25,The system must generate reports (date time file hash status) or other outputs after the file has been scanned.,Non-Security Requirement
+25,The system shall allow clients or administrator to enter the data or upload or download files from or into the system,Non-Security Requirement
+25,The system must meet applicable regulatory requirements,Non-Security Requirement
+25,The system shall offer high Response Time to give results as soon as possible,Non-Security Requirement
+25,The system must be scalable,Maintainability
+25,The system must have capacity of nearly infinity users,Non-Security Requirement
+25,The service of the system must always be available whenever it is needed,Availability
+25,"The results from the scanning process must be reliable, which means minimum or no false positives",Integrity
+25,The system shall allow every history of scans to be recoverable in case of system interrupt,Auditing
+25,"The system shall be interoperable across all platforms e.g different browsers, operating systems and hardware.",Non-Security Requirement
+26,The system user with privileges should input password and be able to log into the system.,Authentication
+26,The system shall allow use of passwords and usernames to access and modify data,Authorization
+26,The system shall allow easy storage retrieval and manipulation of data,Non-Security Requirement
+26,The system offers an easy to understand interface.  Henceforth people of different age groups can use the system.  Pictures and simple choice of words are used in the system.,Non-Security Requirement
+26,The system offers quick retrieval of information,Non-Security Requirement
+26,Technical constraints – system should be easy to use for users as we may not see them but they will use the system without training.,Non-Security Requirement
+26,"The system survives under its boundaries, which also sets limits to its operations, and the limits make up the restrictions.",Survivability
+26,"The system shall provide reliable performance in terms of throughput, response time.",Non-Security Requirement
+26,"The system must provide services that are user friendly, reliable and flexible",Non-Security Requirement
+26,The system components shall be expandable.,Maintainability
+26,The system shall allow a user to be able to retrieve information from the database.,Non-Security Requirement
+27,The system shall use Bluetooth a wireless technology for the transmission of data among two devices in close proximity of each other,Non-Security Requirement
+27,"The system shall apply a mechanism to establish proof of identities, to verify who a particular user is.",Authentication
+27,The system shall provide Bluetooth authentication so that users do not need to disable laptop authentication as they have to frequently unlock the laptop during office working hours.,Authentication
+27,The system shall allow a user to use Bluetooth to enable smartphone that communicates with a laptop over a short-range wireless link.,Non-Security Requirement
+27,The system shall allow pairing of smartphone with the laptop.,Non-Security Requirement
+27,"The system shall offer a user-friendly UI for easy interfacing, so that less literate patients can also use it and the buttons are clearly labeled, large enough and visible. Usability",Non-Security Requirement
+27,The system has very few interfaces that it does not confuse users as they advance into the system.,Non-Security Requirement
+27,The system shall support at least 200 concurrently connected users.,Non-Security Requirement
+28,The system should maintain basic patient information and permissions on a central server.,Non-Security Requirement
+28,"The system shall allow new accounts for patients, medical centres and health practitioners to be created.",Non-Security Requirement
+28,The system capture and store users’ fingerprint template at the initial signing in.,Non-Security Requirement
+28,The system should be able to match fingerprint at login.,Authentication
+28,The system should allow users to store critical information such as allergies and conditions on a central server.,Non-Security Requirement
+28,The system should allow certified medical facilities to access critical patient information as needed.,Authorization
+28,The system shall maintain full patient medical records in an encrypted format on a server.,Confidentiality
+28,The system shall provide a common API for health information systems to update and read records.,Non-Security Requirement
+28,The system shall allow approved certified health providers to append information into the encrypted central server.,Authorization
+28,The system shall allow health care providers to access the system through a screen based software application.,Non-Security Requirement
+28,The system shall allow individual facility  servers to remain unaffected when the central server fails.,Survivability
+28,The system shall ensure that the central server remain unaffected when the institutes system fails.,Survivability
+28,"The system shall enforce encryption on all files, communication channels and backups.",Confidentiality
+28,The system shall allow for access levels to be implemented on patient information.,Authorization
+28,The system shall provide audit trails when required.,Auditing
+29,The system should be able to sniff the traffic to and from the network in real time’.,Intrusion Detection
+29,"The system should be able to analyze the network traffic and detects intrusion, attacks and threats to the network.",Intrusion Detection
+29,The system should be able to warn the network officers about the possible occurrence of an intrusion attack and provides information regarding that attack.,Non-Security Requirement
+29,The system should be able to block traffic to and from the network that is identified to be potentially malicious.,Immunity
+29,The system should be able to provide reports monthly regarding the anomalies detected.,Non-Security Requirement
+29,The system should be able to provide visualization in terms of graphs.,Non-Security Requirement
+29,The system should be able to monitor the network in real time.,Non-Security Requirement
+29,"The system shall be developed in python and java languages making the program portable I,e platform independent,  the system is easy to transfer from one hardware and/or software system environment to another.",Non-Security Requirement
+29,The system guarantees reliability and availability because the tools used in developing the system (Apache Kafka and Apache Storm) allows the system to be resilient to failure and to be available all the time.,Availability
+29,The system will reduce the amount of time in which similar system take in processing data.,Non-Security Requirement
+29,"This system will be doing near real time anomaly detection instead of batch processing, hence it will give results almost instantly.",Non-Security Requirement
+29,The system is effective because it will detect normal attacks which current systems do not detect.,Intrusion Detection
+29,"The system does not use much hardware and software, hence it is not costly to maintain the system and the system does not require maintenance regularly.",Maintainability
+29,The system does not need frequent updates to its signatures as it will be learning on its own and updating its signatures on its own.,Maintainability
+29,The system should ensure that there is maximum confidentiality and safety assurance on the information.,Confidentiality
+29,The system should allow only those who are authorized to used and access the system and they will have to log in first to use the system.,Authorization
+29,The user interface includes GUI (Graphic User Interface) which contains all basic plug ins that constitute the basic functions of the program.,Non-Security Requirement
+29,The system shall have a log in screen to allow the network administrator to log into the system,Authentication
+29,The system shall have a working environment which is the main screen which will allow the user to monitor the network.,Non-Security Requirement
+29,The system will show the alert messages in case an anomaly has been detected and it will also show a panel of logs of the anomaly detected.,Intrusion Detection
+29,The system’s main screen will also contain tabs for HELP and Static Analysis of the network.,Non-Security Requirement
+30,The system shall have log in and logout capabilities which can be seen as the line of security which most systems should possess for authentication and accountability purposes.,Authentication
+30,The system shall have imaging ability so as to make a copy of the information contained on the mobile device which will be used during the forensics process as the test data source,Non-Security Requirement
+30,The system shall have extraction modules that will be able to take out information from the image that has been created,Non-Security Requirement
+30,The system shall have analysis module that will use metadata contained with the extracted information detect location data so as to create a movement map from this information,Non-Security Requirement
+30,The system shall have high performance with respect to its responsiveness and its ability to maintain stability when requested to deal with a particular workload.,Non-Security Requirement
+30,The system shall have a higher RAM size to increase the computers processing resources during imaging and extraction stages.,Non-Security Requirement
+30,The system shall implement input validation to help in increasing fault tolerance and ultimately reliability.,Immunity
+30,The system shall ensure the hashing and extraction modules are both easy to use and have a user manual explaining how they work and why they are incorporated into the system.,Non-Security Requirement
+30,The system shall have capacity to handle complex algorithms as well as huge amounts of data while requiring high speeds of execution to keep up with these aspects.,Non-Security Requirement
+30,The system embedding module as well as the scanning tool will offer relatively good performance and resource behaviour due to the implemented design which have efficiency in mind.,Non-Security Requirement
+30,"The system maintainability shall be implemented through the use of proper coding principles and practices such as putting comments in a proper, organized and standard manner in the program.",Maintainability
+30,System modules will be loosely coupled to allow for easy maintainability when used by the users.,Maintainability
+30,The system shall ensure portability by enforcing a relatively generalized level of abstraction that should appear between the system interfaces and the application logic.,Non-Security Requirement
+30,The system shall ensure that the application may be transferred to and installed on another platform with ease.,Non-Security Requirement
+30,The system will be made in a way so it may be compatible with other system architectures.,Non-Security Requirement
+31,The system shall enable a user to have a functional account with the Twitter platform and create an application to access tokens.,Non-Security Requirement
+31,The system must be able to connect to Twitter Streaming API.,Non-Security Requirement
+31,The proposed system should be able to extract raw data from Twitter in real time.,Non-Security Requirement
+31,The system should be able to pre-process the unstructured data into meaningful information match with existing keywords in database,Non-Security Requirement
+31,The system will be used by government officials to bring relevant information to the user unlike the normal web search where information retrieval is difficult as hundreds of irrelevant documents are returned in response to a search query.,Non-Security Requirement
+31,The system of web data mining is reliable as the hardware and software is compatible.,Non-Security Requirement
+31,The system can be reliably used on any device that meets the specified hardware and software requirements.,Non-Security Requirement
+31,The system shall be able to handle a growing amount of work and also to be enlarged in order to accommodate that growth.,Maintainability
+31,"The system shall enable web data mining from Twitter, Twitter API provides different levels of accessing data through its Twitter Data Grants program.",Non-Security Requirement
+31,The system’s logistics are usually accessed hence its availability is guaranteed when and as required.,Availability
+31,The system is compatible with all operating systems.,Non-Security Requirement
+31,The system database storing keywords will be secured against SQL injection attacks to reduce false positives.,Immunity
+32,The system shall allow a member to spontaneously form a group of n signers using group public keys which associate the group members,Non-Security Requirement
+32,The system shall allow the user to sign a document,Integrity
+32,The system shall allow whistle-blower to be able to send the message digest using his mobile phone to Zimbabwe Anti-Corruption Commission,Non-Security Requirement
+32,The system shall enable verifying of the signature using the group public key so that it will be convinced that it actually came from the organization without the knowledge of the actual singer.,Authentication
+32,The SAG system can perform well in the web environments.,Non-Security Requirement
+32,Th system adapts to all types of application and can operate reliably under various conditions without failure.,Non-Security Requirement
+32,The system is easy to use and user friendly.,Non-Security Requirement
+32,Our system gives good performance and resource behaviour.,Non-Security Requirement
+32,"The system is easy to maintain as it offers modularity, understandability, changeability, testability, reusability and transferability from one team to another.",Maintainability
+32,"The software can easily be transferred to another environment, including install ability.",Non-Security Requirement
+33,The system shall be able to capture data packs,Non-Security Requirement
+33,The system shall be able to de-fragment captured packets,Non-Security Requirement
+33,The system shall be able to analyse the captured packets,Non-Security Requirement
+33,The system shall be able to interpret the analysis results,Non-Security Requirement
+33,The system shall be able to log the IP address accordingly,Auditing
+33,"The system can perform well in the web environments and has few resources usage, the system must consistently check the resource use requests before.",Non-Security Requirement
+33,The system must allow scalability so as to perform legitimate modification of user data.,Maintainability
+33,The system ensure a secure storage of the user patterns so as to protect against compromise attackers.,Confidentiality
+33,The system shall be able to block any illegitimate detections so as to render efficiently utilise system resources.,Immunity
+33,The system shall be able to minimize false positives and false negatives.,Non-Security Requirement
+33,"The system must be supported by the following characteristics, testability, adaptability, extensibility, serviceability and localizability.",Maintainability
+33,"The system adapts to all types of application and provides maturity, fault tolerance and recoverability.",Survivability
+33,The static attributes of the system predict potential operational performance bottlenecks and future scalability problems early to allow for correction early.,Survivability
+33,The system user interface shall comprise of a front end and SQL back end contributing to a great user experience.,Non-Security Requirement
+33,The system shall have an interface which shall have a set of command buttons which the user shall use to manipulate the system while the backend shall have a set of relations defining user privileges and user patterns as noted over a designated time frame.,Non-Security Requirement
+34,The system shall enable potential blood donors to register and answer a health history questionnaire,Non-Security Requirement
+34,The system shall be able to screening of blood to occur at the blood bank and results to be entered into the system,Non-Security Requirement
+34,The system shall be able to defer ineligible donors and inform eligible donors via SMS,Non-Security Requirement
+34,The system shall be able to keep an inventory of the donated blood id and type,Non-Security Requirement
+34,The system shall enable that when a request is made by the doctor/hospital a session is opened and a confirmation key is generated and sent to the doctor/patient via email which they then will use after receiving the correct requested blood.,Non-Security Requirement
+34,The system shall be able to enable payment which will have 2 factor authentication (static password and OTP),Authentication
+34,The system shall be able to allow a user to register and sign in for the blood recipient,Authorization
+34,The system shall be able to hash passwords,Confidentiality
+34,The system shall be able to authenticate the username and password,Authentication
+34,The system shall be able to validate input,Immunity
+34,The system shall be able to encrypt communication,Confidentiality
+35,The system should be able to identify the current location of the patient in times of emergencies,Non-Security Requirement
+35,"The system shall be able to produce an incident report which contains (Patient location, Patient current health status, Patient History)",Non-Security Requirement
+35,The system should have the ability to send informative alert to the EMS providers and the next of kin.,Non-Security Requirement
+35,The system should generate a road map from RRT to the patient and then to the nearest hospital,Non-Security Requirement
+35,The system shall be able to notify the respected parties of the clinical incident  even when there is a fault,Availability
+35,The system shall be able to provide help in a short period of time.,Non-Security Requirement
+35,The system shall ensure that in the event of a crisis the patient is only required to press the power button three times thereby simplifying how the patient interacts with the system.,Non-Security Requirement
+35,The interface of the system on the EMS administrator side will be well articulated so that even individuals with low level of computer literacy will be able to use the system.,Non-Security Requirement
+35,The system shall resist unofficial and unlawful usage even the action is by accident or intended.,Immunity
+35,The system should only grant access to legitimate users and in the defined stamp.,Authorization
+35,"The system shall ensure that the exchange of data is between mobile and web-based application software, humans and combinations of these.",Non-Security Requirement
+35,The system data well integrated with the web-based application in a seamless manner since both systems use the same database for sharing data.,Non-Security Requirement
+35,The system works well in reducing the affiliated risk of errors from inaccurate data formats,Non-Security Requirement
+35,The web application will be secured by hardening and protecting the servers and restricting access from the outside.,Confidentiality
+35,"The system shall be able to create and enforce secure coding practices throughout the development by strictly identifying the originator of the data that is required, recognizing the data items and data structures that are necessary for exchange.",Non-Security Requirement
+35,"The system shall implement clear secure data exchange protocols, it is ideal to implement secure protocols and document the interfaces and the protocols being utilized.",Non-Security Requirement
+36,The system shall be able to locate and monitor a vehicle using GPS,Non-Security Requirement
+36,The system shall be able to locate an Examiner during Road Test,Non-Security Requirement
+36,The system shall be able to allocate an Examiner a Route to use once he finishes testing a learner driver in the Yard,Non-Security Requirement
+36,"The system shall be able to produce a log of number of passes and failures, in relation to the Examiner",Non-Security Requirement
+36,The system shall be able to alert the control room through webpage notification if Objects exit defined routes,Non-Security Requirement
+36,The system shall be able to update eligible vehicles from different driving schools which are permitted to conduct Road Test,Non-Security Requirement
+36,The system shall be able to enter new applicants into the system database,Non-Security Requirement
+36,The system shall be able to allocate examination time for applicants,Non-Security Requirement
+36,"The system shall ensure that for the generation of the report system, the report will be generated in the least possible time.",Non-Security Requirement
+36,The system shall be able to ensure that the number of registered vehicles should not affect the performance of the system,Non-Security Requirement
+36,The system shall ensure that not much time is spent on loading the web page.,Non-Security Requirement
+36,The system shall be able to authenticate users so that any unauthorized persons should not be granted by the system,Authentication
+36,The system shall not be vulnerable to the security attacks,Immunity
+36,Information relating to passwords must be confidential,Confidentiality
+36,"The system ensures the software quality attributes reliability, efficiency, user-friendliness, flexibility.",Non-Security Requirement
+36,"The system shall be able to implement clear secure data exchange protocols, it is ideal to implement secure protocols and document the interfaces and the protocols being utilized.",Non-Security Requirement
+37,The system should be able to log all activities taking place on the system for audit trial purposes,Auditing
+37,System should utilize a centralized database,Non-Security Requirement
+37,The system should be able to allow the user to swipe his or her tag/card on the RFID reader and check if its valid or not,Non-Security Requirement
+37,The system should be able to match current faceprint with the faceprints in database,Authentication
+37,The system should be able to match RFID card/tag id with the user’s face/person id to make for access to be granted,Authentication
+37,The system should be able to reject access to the person who presents the tag that belongs to someone else in high probability,Authentication
+37,"The system shall provide a high speed of searching, comparing and matching the captured image with the one in the data base as determined by the algorithm used.",Non-Security Requirement
+37,A system should be designed having the psychology and physiology of the users in min.,Non-Security Requirement
+37,The system shall be efficient and effective to use and the tasks shall be accomplished on time,Non-Security Requirement
+37,The system shall be easier to understand and learn how the system actually works,Non-Security Requirement
+37,The system will ensure that users have a good experience of using it as well as their ability to quickly navigate the self-explanation design of the system.,Non-Security Requirement
+37,The system shall put proper controls for user input validations and configuration management to resist software tempering,Immunity
+37,"The system shall authenticate all users and grant access only to authorized users, to prevent unauthorized access to admin console",Authorization
+37,The system shall be able to allow logging of each user activity.,Auditing
+37,The proposed system will allow only a registered user to be granted access into some restricted zones within the organization.,Authorization
+37,"The system modules are designed so that they can communicate with each other,  It applies to the hardware, software interfaces that will between the user and the machine.",Non-Security Requirement
+37,In this system the RFID system should be linked to facial recognition system so that it functions as one access control security system. Functionality,Non-Security Requirement
+37,The system user interface should be designed to make the interaction between the user and machine simple.,Non-Security Requirement
+37,The system shall allow users to interact with the RFID and facial recognition-based-access control system.,Non-Security Requirement
+37,The system enforces security administration to manage all the rights to the system features.,Authorization
+38,The system must be able to deal with network threats on the computer it would be installed on.,Intrusion Detection
+38,"When packets come in through the NIC, the system should be able to detect traffic out of the norm.",Intrusion Detection
+38,The system is supposed to alert the user on malicious activities and recommend an action to be taken.,Non-Security Requirement
+38,The classifiers (algorithms in place) must be able to classify data according to its attributes and how they can learnt.,Non-Security Requirement
+38,"The system shall ensure that in the event there are new attributes are encountered, based upon the information it already has, a prediction will be made on the data.",Non-Security Requirement
+38,The system shall be able to learn normal vs anomalous patterns,Non-Security Requirement
+38,"The system shall collect suspicious traffic and ancillary information that describes or characterises the traffic, identifying distinct network connections or associations and including enough detail to assist criminal investigations and prosecutions",Non-Security Requirement
+38,The system shall be detecting intrusions specific to a designated area of protection,Intrusion Detection
+38,"The system shall be detecting denial of service attacks to include service overloads, broadcast storms and also message flooding",Intrusion Detection
+38,The system shall be able to apply automatic recording of events and some incidents Security,Auditing
+38,The system shall be monitoring and scanning the network,Non-Security Requirement
+38,The system shall monitor and scan host,Non-Security Requirement
+38,The system shall ensure that the IDS performance is sufficient enough to carry out real timeSR (real time means that an intrusion has to be detected before significant damage has occurred).,Non-Security Requirement
+38,The system shall be able to maintain its performance over time.,Non-Security Requirement
+39,The system shall allow the user to quit the program after it has started.,Non-Security Requirement
+39,The system shall allow the user to access the start menu screen.,Non-Security Requirement
+39,The system shall allow the user to view the signature parameters and their values.,Non-Security Requirement
+39,The system should be useful to enhance with further technology in future to improve its features compared to the existing system.,Non-Security Requirement
+39,The system should be able to perform in all independent paths that all the logical conditions are satisfied.,Non-Security Requirement
+39,The system should pertain to all the situations so that it can be recoverable in any error conditions.,Survivability
+39,The system should work all the time and provide a means to handle errors with little or no input from the user.,Availability
+39,The data provided by the system should be validated and verified were possible.,Immunity
+39,The system should be maintained properly so that it should be able to resolve any data conflicts and sustain at any condition.,Maintainability
+39,The program coding should be well documented and laid out particularly to facilitate future upgrades and additional functionality being added at a later date.,Maintainability
+39,The software should be easy to use with little training or experience.,Non-Security Requirement
+39,The  system should be able to carry out each task requested by the user as quickly as possible.,Non-Security Requirement
+39,The system should be developed with future upgrades and additional functionality being added at a later date.,Maintainability
+39,The system should be able to provide data for the current maximum number of tags presently two thousand for a period of thirty days in whatever format the user decides.,Availability
+39,The system should operate with the minimum adequate resource levels to that ensure it performs at a level acceptable to the user,Non-Security Requirement
+40,The system shall load datasets and preprocess them through tokenization and lemmatization,Non-Security Requirement
+40,The system shall learn how a spam and good email look like for future classification through the use if machine learning algorithms,Non-Security Requirement
+40,The system shall compute probabilities of an incoming email and classify it as spam or ham through machine learning,Non-Security Requirement
+40,"The system is dependable as it is developed using a high-level language, a modern classifier and advanced datasets to detects spam but also reduces the false negatives.",Non-Security Requirement
+40,The system can be trusted for spam detection even after using it for a long time as the data that was used for training the classifier is so vast,Non-Security Requirement
+40,The system is definitely more reliable because of the qualities that are inherited from the chosen python platform.,Non-Security Requirement
+40,The system shall not support reverse engineering of its source code,Immunity
+40,The system is deployed as an application on user machines thus it is cost-effective to maintain as it does not have many modules and online documentation including system documentation and test documentation for easy user acclimatization.,Maintainability
+40,"The system is designed to be cross platform supportable,  the system can be used on a wide range of hardware and any software platform (Windows and Linux).",Non-Security Requirement
+41,"The system shall allow the administrator to register and create user accounts, the system shall capture user details like username, email address, phone number etc",Non-Security Requirement
+41,The system shall send a one-time password to the user phone for the completion of the login process,Authentication
+41,The system shall allow generation of public and private keys.  These keys will be used for encryption and decryption of the AES symmetric key for a safer key exchange,Non-Security Requirement
+41,The system shall allow the user to encrypt/decrypt messages using AES algorithm,Confidentiality
+41,The system shall allow the user to check for data integrity using MD5 hash algorithm,Integrity
+41,The system shall allow the user to embed the encrypted message and retrieve encrypted message from the image using LBS technique,Confidentiality
+41,The system can perform well in the web environments and it can also allow multiple clients to login and communicate at the same time.,Non-Security Requirement
+41,The system is easy to use and it is user friendly as it is based and implemented on a website and has an interactive interface.,Non-Security Requirement
+41,The system has clearly defined links and buttons that show the various functionalities that the user may require,Non-Security Requirement
+41,The system interface supports efficiency of use,Non-Security Requirement
+41,The system shall allow uploading or viewing messages,Non-Security Requirement
+41,The system shall allow for checking data integrity,Integrity
+41,The system shall support embedding or retrieving message from the image without user errors.,Non-Security Requirement
+41,"The system shall offer high level security, as it shall give access to authorized users only,",Authorization
+41,The system must also allow users to communicate securely knowing that their confidential data is safe from eavesdroppers.,Confidentiality
+41,The system should have a good interface easy to use and should have buttons with labels to assist users to accomplish their goal communicating confidential results in a secure manner.,Non-Security Requirement
+41,The system should have a clear presentation of elements and it must also be interactive and provides help information to help the clients and give them guidance on how to use the system.,Non-Security Requirement
+42,The system shall be able to detect spam messages and direct them to spam in real time,Intrusion Detection
+42,The system shall enable users to classify messages as spam if misclassified as ham,Non-Security Requirement
+42,The system shall enable users to classify messages as ham if misclassified as spam,Non-Security Requirement
+42,The system shall be able to allow process of filtering the email to be executed in a fast manner since the classifier is only focused on the text within the mail,Non-Security Requirement
+42,The system shall be able to ensure the performance of the classifier is determined by the bandwidth of the receiver but the classifier takes no time in processing the text contents of the email,Non-Security Requirement
+42,The system shall be able to ensure the performance of the classifier is determined by the time taken to correctly classify emails and the time taken to classify,Non-Security Requirement
+42,The system will be very reliable in classifying the emails correctly as ham or spam since a large dataset was used to train the classifier with various emails labeled as ham and spam respectively.,Non-Security Requirement
+42,The system will deliver emails whenever there is internet connection to receive the emails with minimal downtimes,Availability
+42,The system will operate round the clock,Availability
+42,The system shall be able to ensure the user passwords and data will be encrypted to ensure that user information is secured,Confidentiality
+42,The system shall be able to ensure the user access controls will be put in place to restrict unauthorized users to access user accounts,Authorization
+42,The system shall be able to be easily maintained and updated with new data that emerge since the spammers will be trying to bypass the filter with new tricks being employed.,Maintainability
+42,The system can be implemented on any mail server with only a few configurations taking place to suit the framework used on developing the mail server,Non-Security Requirement
+42,"The system will have a homepage which will be responsible for redirecting the user to the desired page, this can be a login page where the user will login to his email account or a registration page where the user creates an email account.",Non-Security Requirement
+42,The system shall have a registration page to capture and verify the details of the new user to see if the provided information conforms to the requirements of the system.,Non-Security Requirement
+42,"The system shall be able to ensure the information provided include a unique username, password and some personal details which are needed to verify that the user is eligible to create an account.",Authentication
+42,The system shall have an optional email field for recovery in case one forgets password the reset link will be sent to that email with instructions,Authentication
+42,The system login page is for already existing users where they provide their unique username and password for verification and once the details are verified they are redirected to mailbox.,Authentication
+42,The system mailbox is responsible for displaying the emails of the logged in user as well as all the spam emails and it will have a dashboard to navigate through the emails.,Non-Security Requirement
+43,"The system shall provide supervisors with ad hoc reports for decision making,’",Non-Security Requirement
+43,The system shall provide administrator with security to data to make sure that unauthorized users do not access the information.,Authorization
+43,The system shall provide all the internal users a backup of the operational and transactional data.,Survivability
+43,The system shall provide users with a system that is error free and efficient in capturing and retrieving information.,Non-Security Requirement
+43,The system shall provide customers with a system that is error free and process their cases quickly.,Non-Security Requirement
+43,The system should be easy to maintain and it should be modifiable.,Maintainability
+43,The system should be computer based.,Non-Security Requirement
+44,The system should have access control mechanism that take into account the use of passwords and individuals access rights.,Authorization
+44,Each user is to be configured with a unique User Name and a password that can be changed when it is necessary.,Authentication
+44,The system super administrator should be able to grant access privilege to users and restrict access of information and data users can view or modify at any given time.,Authorization
+44,The system should have the ability to validate entered data hence reducing redundancy and duplication in the database.,Integrity
+44,The system should use report –generating modules to produce reports that can be conveniently used by management in decision making.,Non-Security Requirement
+44,The system should have a user-friendly interface which is easy to use and accommodate all types of impairments such as visual impairments.,Non-Security Requirement
+44,The system should incorporate easier search mechanism that can assist users in retrieving and searching the required information.,Non-Security Requirement
+44,The system should reduce the workload and the amount of information to be entered through creating automatic updates between related tables and queries in the database.,Non-Security Requirement
+44,Use of passwords to control access to data to reduce corruption and preserve confidentiality.,Authentication
+44,The new system should work very fast in retrieving and updating records.,Non-Security Requirement
+44,The system should be accurate and easy to operate.,Non-Security Requirement
+44,Use of a central database to enable real time data capturing and manipulation to facilitate access to laptop details from any computer connected to the database.,Integrity
+44,The system should be able to identify and trap user input error,Immunity
+44,The system shall not permit input of wrong data type.,Integrity
+44,The system should allow use of stringent passwords and different view levels to control access to data to reduce electronic fraudulent activities and unauthorized access to data.,Authorization
+44,The system should allow quick and flexible means of entering information for processing and GUI based on Windows architecture should be employed.,Non-Security Requirement
+44,The system must have a log on feature limiting individual uses to those functions they have a need to access according to their responsibilities.,Authorization
+44,The system database should be backed up continuously at least once every for hour in order to minimize data loss in the case of a catastrophic failure.,Survivability
+44,The systems administrator should maintain the system and its databases to ensure integrity and availability of information.,Integrity
+44,The system should reduce the workload and the amount of paper work that has to be filed.,Non-Security Requirement
+45,The system shall run over the MPLS network.,Non-Security Requirement
+45,The system shall require a password to login the Provider Routers.,Authentication
+45,The system shall ask user to provide password.,Authentication
+45,System must allow clients to run a separate routing protocol from one in ISP network.,Survivability
+45,The system shall allow different clients to run in different OSPF areas.,Non-Security Requirement
+45,The system shall ensure device in one ODPF area must not communicate with another in a different OSPF area.,Authorization
+45,"The system shall ensure that the end user will not experience any significant performance degradation while accessing the system wirelessly or remotely as compared with the access from the wired LAN,",Non-Security Requirement
+46,The system shall ensure that the authentication server interact with the database to check for registered user from the database,Authentication
+46,The system shall ensure that the authentication server communicate with the door controller for opening and closing the door.,Non-Security Requirement
+46,The system shall have a database for storing of user accounts and particulars of the registered users.,Non-Security Requirement
+46,The system shall allow a lookup of registered users if requested by the authentication server.,Authentication
+46,The system shall allow a user to search and make a selection of nearby devices for handshake initiation.,Non-Security Requirement
+46,The system shall allow a user to change the temporary PIN received from the system.,Non-Security Requirement
+47,"The system will stand in-between the client and the server, however, it is associated within the server’s architecture.",Maintainability
+47,The system shall allow traffic data in the form of HTTP requests/packets are sent back and forth from client to server during normal service provision.,Non-Security Requirement
+47,"The system functions as an IDS/IPD and aids in relieving traffic targeting the server, in the event that a distributed DOS attack occurs and the server is flooded with the requests and is therefore unable to provide its usual service(s) to the client.",Intrusion Detection
+47,The performance of the system will be measured as the amount of work accomplished by the system and the manner in which the system will function.,Non-Security Requirement
+47,The system will be designed so that it will have short time to respond.,Non-Security Requirement
+47,The system shall have high throughout which is the output relative to input.,Non-Security Requirement
+47,The system should have a high rate of processing the work and the services rendered.,Non-Security Requirement
+47,The system shall have high availability wherever it is needed.,Availability
+47,The system shall have short time for data transmission.,Non-Security Requirement
+47,The system will provide good quality online services.  The system will be easy to use since a straightforward user interface will be provided.,Non-Security Requirement
+47,The system shall provide authentication service which is tested when logging into the Django admin panel (back-end) of the system when the user logs into the system by entering credentials created from command prompt when running the manage code.,Authentication
+47,The system shall the user to enter the URL of the local host and port for the admin panel in the browser and proceeds to log in.  This is provided by the Django framework,Non-Security Requirement
+47,The system shall enable the administrator to log into the system and to upload the captured traffic data into the analysis system so as to be accessed by any other administrators available.,Auditing
+47,The system shall allow the administrator to browse for the file within their local system and submit it to the analysis platform.,Non-Security Requirement
+47,The system shall allow the results containing a list of IP addresses that have been singled out to be viewable on the web based platform.,Non-Security Requirement
+48,The system shall be able to detect SQL Injection and XSS vulnerabilities for a website or a web application.,Intrusion Detection
+48,The system shall be able to analyse the detected vulnerability.,Intrusion Detection
+48,The system shall be able to identify acceptable low false positive rates.,Immunity
+48,The system shall be able to inspect SSL certificate.,Auditing
+48,The system shall be able to generate a report of the detected and analysed vulnerabilities.,Intrusion Detection
+48,The system will have a very low False Positive Rate so that it can correctly identify the false positive calls and differentiate them from the real vulnerability ones.,Immunity
+48,The system will have a very low False Negative Rate which means it be able to detect an actual vulnerability when it exists.,Immunity
+48,The system scanner may accept a certain number of URLS that should test them for selected vulnerabilities.,Intrusion Detection
+48,The system should be able to carefully diagnose the real vulnerabilities when they exist based on conducting formula-based experiments.,Intrusion Detection
+48,The system shall allow for the creation of test-bed environment (web applications and/or websites that can be tested for penetration testing and hacking) where experiments should be conducted.,Non-Security Requirement
+48,"The system shall tested in order to monitor its behaviour from accuracy, performance, false positives and false negatives.",Non-Security Requirement
+48,The system should have a friendly user interface for ease of use purposes and for a better user experience.,Non-Security Requirement
+48,The contents of the proposed project should be implemented using Python programming language.,Non-Security Requirement
+48,The components and the functionalities of the project are associated with a friendly interface design to enhance user’s experience.,Non-Security Requirement
+48,Parameter inputs are supplied using different user friendly input components that ate based on Graphical User Interface (GUI) concepts.,Non-Security Requirement
+48,Reports should be delivered in industry-standard format.,Non-Security Requirement
+49,The system downloader shall allow downloading of contents from the server (music store).,Non-Security Requirement
+49,The system downloader shall allow trimming of each song into small parts.,Non-Security Requirement
+49,The system player shall be responsible for hashing the trimmed parts’ names.,Confidentiality
+49,The system player fills the look-up table with required data.,Non-Security Requirement
+49,The system player locates the hidden folder.,Non-Security Requirement
+49,The system player shall be sends contents into the hidden folder.,Non-Security Requirement
+49,The system player shall locate and retrieve required contents from the hidden folder.,Non-Security Requirement
+49,The system player shall rearrange correctly the random trimmed song parts.,Non-Security Requirement
+49,The system player shall play audio files.,Non-Security Requirement
+49,The system player shall be interact with user using a Graphical User Interface.,Non-Security Requirement
+49,The system comprises of different modules that operate hand-in-hand to accomplish the desired goal.,Non-Security Requirement
+49,The system modules interact with the user through the Graphical User Interface e.g the downloader module is initiated by the user through the download button at the user interface.,Non-Security Requirement
+49,The system shall ensure that most of its operations will not be user-oriented but will be in the background such that only the basic operations are required to be known by the user such as how to purchase a song and how to play a song,Non-Security Requirement
+49,"The system will be divided into modules i.e downloader, trimmer, player to enhance the maintainability of the system and its troubleshooting",Maintainability
+49,The system shall be able to accomplish that which it was designed for with no glitches.,Non-Security Requirement
+49,The system’s ability to produce a trimmed output will deprive an attacker (pirate) access to a single complete song file from any point onwards.,Immunity
+49,"The player will hide the trimmed files from any direct contact with user or attacker, thereby reliably depriving any illegal sharing of files.",Confidentiality
+50,The system shall allow a user to create an account.,Non-Security Requirement
+50,The system shall allow a user to login.,Non-Security Requirement
+50,The system shall allow a user to view and update details.,Non-Security Requirement
+50,The system shall generate a suppression report.,Non-Security Requirement
+50,The system shall generate a generalisation report.,Non-Security Requirement
+50,The system shall allow authorized user to edit patient details.,Authorization
+51,The system shall perform analysis of network traffic payloads across the organization network,Non-Security Requirement
+51,The system shall analyse and record suspicious packets signatures and detects an anomaly if the following packets data matches the recorded threat related signatures.,Intrusion Detection
+51,The system shall use honeypot which records and analyses packets flowing through the network.  A honeypot is a system decoy which is used to make the attacker believe that he/she is attacking the intended system.,Intrusion Detection
+51,The system shall ensure that the honeypot records the attacker’s activities and warns the system administrators in the event of a threat to the system being protected.,Non-Security Requirement
+52,The system shall enable creation and editing of user details.,Non-Security Requirement
+52,The system shall enable patient management.,Non-Security Requirement
+52,The system will ensure user validation will be done during login to insure that the user is valid and that the user only has access to his or her permission data.,Authentication
+52,The system will ensure that general users will only have access through the user interface.,Immunity
+52,"The system will have consistent interface formats and button sets for all forms in the application, will have a form based interface for all data entry and viewing formats.",Non-Security Requirement
+53,The system shall provide invisible digital watermarking devised with use of the Discrete Cosine Transformation which encompasses the factors of complex computations and robustness.,Non-Security Requirement
+53,The system shall provide security principles such as authentication.,Non-Security Requirement
+53,The system Digital watermarking platform creates an environment for embedding and extracting the watermark from an image.,Non-Security Requirement
+53,The system shall provide a section for verification in the sense that if an image is said to have a watermark it should be able to detect and display the watermark.,Immunity
+53,"The system shall allow an author who desires to protect his/her work from unauthorized use, to upload an image to embed the invisible digital watermark whenever  submitting a piece of art.",Confidentiality
+53,"The system shall in the event that a watermarked image is submitted twice or more by different authors, the administrator shall be able to verify the legitimate owner of the image to protect the owner copyrights.",Immunity
+53,"The system shall ensure that, as a watermark is an essential part of data, it must continue even after signal processing and data manipulation including malicious operation that endeavors to remove the watermark.",Integrity
+53,The system shall offer a high speed in the time taken by the system to embed and retrieve the watermark.,Non-Security Requirement
+53,"The system including hardware, firmware and software shall adequately perform the task for which it was designed or intended for a stated time and environment.",Non-Security Requirement
+53,The system principle of authentication applies in that the system notifies if there is a watermark on the image or not.,Authentication
+53,The system shall enable retrieval of the watermark from the image and displaying the similarity of the original image and the watermarked image.,Non-Security Requirement
+53,The system ensures that the time taken to embed the watermark is displayed along with the hash value of the image.,Non-Security Requirement
+53,The digital watermark system is compatible to all the operating system.,Non-Security Requirement
+53,The embedding module of the invisible digital watermark is implemented using the Discrete Cosine Transform (DCT).,Non-Security Requirement
+53,the watermark verification platform is implemented using C# and a Graphical User Interface.,Non-Security Requirement
+54,The system shall capture network traffic between the hypervisor and the subject/monitored virtual machine.,Intrusion Detection
+54,The system shall store captured traffic data from a pre-determined period.,Non-Security Requirement
+54,The system shall monitor the virtual machine from hypervisor level.,Non-Security Requirement
+54,The system shall detect instructions based on their signatures and classify them according to severity.,Non-Security Requirement
+54,The system shall automatically acquire a forensic image of the compromised VM main memory upon detection of a severe intrusion.,Auditing
+54,The system shall preserve the integrity of acquired forensic imagines by applying integrity checksums and hashes.,Integrity
+54,The system shall provide reports on currently stored network captures,Non-Security Requirement
+54,The system shall provide reports on intrusions their classifications and action taken,Non-Security Requirement
+54,The system shall provide reports on failure and success of forensic image acquisition,Non-Security Requirement
+54,The system shall provide reports on statistics of acquired images (documentation),Non-Security Requirement
+54,The system ensures integration of all modules including theSR and memory acquisition modules as a proof of concept,Non-Security Requirement
+54,The system shall make use of the web based interface for information and reporting will meet the necessary standards necessary to meet the performance requirements.,Non-Security Requirement
+54,"The Intrusion Detection module will be based on a tried and tested architecture and the same will apply to the memory acquisition tool,  to avoid violating the proper coding principles as well as best practices for documentation.",Maintainability
+54,"The system shall be easy to install, learn and operate more so for less forensically qualified IT personnel.",Non-Security Requirement
+54,The system shall provide access control to the user interface.,Authentication
+54,The system shall provide a secure channel of communication between the backend system and the web user interface.,Immunity
+54,"The reports for the Intrusion Detection Module as well as the reports and result of the Evidence Collection Module will be presented on a web based graphical user interface using the python web framework, Flask.",Non-Security Requirement
+55,The system shall provide log in and logout capabilities which can be seen as the first line of security which most systems should possess for authentication and accountability purposes.,Authentication
+55,"The system shall provide compression ability so as to save data usage, time and storage space and also decompression option for the file to be presentable or readable to the end user.",Non-Security Requirement
+55,"The system shall have encrypt and decrypt modules in place to attain better and improved security, for containing privacy invasions in overall.",Confidentiality
+55,The system shall provide file type filtering so as to avoid overloading the normal flow information with unnecessary files.,Survivability
+55,The system shall allow processed files to be moved over to the end of communication channel that is from one machine to the other.,Non-Security Requirement
+55,"The system provides a light weight application, implying that it has that capability to cater for those machines which are very slow in terms of processing to achieve a better service.",Non-Security Requirement
+55,"The system shall provide through the database ability to search and find a certain competent doctor who can provide help promptly, with the capability to give feedback to user in the case that no doctor is assigned in the first place.",Non-Security Requirement
+55,The system offers little room for a delayed data transmissions and system failures due to error handling procedures and feedbacks.,Survivability
+55,"The system offers ability to send and receive messages and files without losing part of the data, quality and exact size retaining.",Non-Security Requirement
+55,The system is a lightweight app which has all the algorithms and libraries engraved within itself for easy management of information which that app would be working with thus making its maintenance easy and simple.,Maintainability
+55,"The system deliverable is a standalone one, which can be an executable that can also be easily taken to a desktop machine and easily used on windows platform.",Non-Security Requirement
+55,The system executable files can be uploaded on online storages and can be downloaded and used by the next person on the other end.,Non-Security Requirement
+55,"The system shall provide a simple to use interface, for computer novices to be able to select files to be compressed and encrypted and send them without any much difficulties whilst in the back and achieving our goals.",Non-Security Requirement
+55,The system shall integrate the instructions procedures or operations guide into the deliverables so that whenever one fails to perform a certain action he/she has somewhere to refer to.,Non-Security Requirement
+56,The system shall be able to detect an approaching figure.,Non-Security Requirement
+56,The system shall be able to input digits.,Non-Security Requirement
+56,The system shall be able to display the punched digits.,Non-Security Requirement
+56,The system shall be able to authenticate pin entered.,Authentication
+56,The system shall be able to open the door when the pin is correct.,Non-Security Requirement
+56,The system shall ensure that buzzer must ring if 3 consecutive wrong attempts are entered.,Non-Security Requirement
+56,The system shall ensure that GSM must send an SMS alert message when 3 consecutive wrong attempts are entered.,Non-Security Requirement
+56,The system shall be secured against environmental threats and this is one of its prime function.,Confidentiality
+56,The system can be used in other platforms such as switching circuit or concerted to home security.,Non-Security Requirement
+56,The system components are not going to be degraded by weather changes such as heat or humidity even the casing will be designed to suit the prevailing weather conditions.,Immunity
+56,The system shall be reliable as routine maintenance shall be done often.,Maintainability
+56,"The system shall be fast in intrusion response, to help in stopping the intensity of the damage or mitigation of the risk.",Immunity
+56,The system is designed to give the user many options that include switching,Non-Security Requirement
+56,"The system can be configured to work with a camera, a PC and other access control system to enhance multiple factor authentication.",Authentication
+56,"The system consists of both hardware and software, it is relatively simple to integrate it to other systems.",Non-Security Requirement
+56,The system will cater for its ability to be extended with more features and functionalities without compromising its original one or affecting the operations of the user.,Maintainability
+56,"This system is not complex, it is an Intelligent engineering artifact that is user-friendly, it only requires the attention of the security personnel and their reaction to its report.",Non-Security Requirement
+57,The system shall be able to detect motion within the camera feed and capture and image where motion is detected.,Non-Security Requirement
+57,The system shall be able to detect faces in the captured image to see there are human faces within the image.,Non-Security Requirement
+57,The system shall be able to recognize the faces detected with the image.,Non-Security Requirement
+57,The system shall be able to send an SMS and an Email to security when the detected face is not in the system’s database.,Non-Security Requirement
+57,The system ISAAS will have scalable speed to meet the response time and performance targets and it should be able to serve detection concurrently without any delay or unrealistic waiting time for a response.,Non-Security Requirement
+57,The system should be efficient to use and it takes less time to accomplish a particular task,Non-Security Requirement
+57,The system will ensure users have a good experience of using the system as well as their ability to quickly navigate the self explanatory design of the system.,Non-Security Requirement
+57,The system shall be safeguarded against deliberate and intrusive faults from internal and external sources as it has proper controls such as user input validations and anti-software tempering,Immunity
+57,"The system shall offer authentication, authorization, configuration management to prevent access to admin console.",Authorization
+57,The system shall be available to users all the time to ensure a 24/7 service delivery and give results in a short period of time.,Availability
+57,The proposed system shall be designed such that any glitch can be fixed in no time to restore service to users and it will allow adding functionality easily.,Maintainability
+57,"The system shall allow to create and enforce secure coding practices through strictly identifying the sources of required data, identifying the data items and data structures required for the exchange.",Non-Security Requirement
+57,"The system shall be able to clearly identify relevant protocols for the data exchange, document or reference the technical requirements for data exchange including: the source, data items, data structures, timing method, and protocols.",Non-Security Requirement
+58,The system shall be able to allow cloud user to register and create an account.,Non-Security Requirement
+58,"The system shall capture user details such as user name, id number, email address, mobile number etc in the registration process.",Non-Security Requirement
+58,"The system must generate a shared encryption key, upon registration.",Confidentiality
+58,The system shall be able to allow the user to generate their ECC public and private keys.  These keys are to be used for the encryption of the AES encryption key and also for PDP.,Confidentiality
+58,The system shall be able to allow the user to upload and download stored files.  The system shall provide a platform that allows the user to upload files for storage and also to retrieve the files by downloading them when required.,Non-Security Requirement
+58,The system shall be able to secure uploaded files using AES algorithm with a 256-bit key.  The system shall automatically encrypt the files that will be uploaded by the user for storage using a 256-bit encryption key.,Confidentiality
+58,The system shall be able to allow the user to check the integrity of stored data through the PDP functionality.,Integrity
+58,The system can perform well in the web environments and also with huge files.,Non-Security Requirement
+58,The system can allow multiple clients to login and save their files to the remote server.,Non-Security Requirement
+58,The system is also easy to use and user friendly as it is based and implemented on a website and has an interactive interface.,Non-Security Requirement
+58,The system has clearly defined links and buttons that show the various functionalities that the user may require.,Non-Security Requirement
+58,The system is web based and therefore guarantees maximum availability of data to the cloud data owners.,Availability
+58,"The system is easy to maintain as it can easily be integrated with other systems, modified or reused on other different platforms",Maintainability
+58,"The system is developed using python programming which is platform independent meaning that it can be deployed used on any platform, be it windows, Linux or MAC OS.",Non-Security Requirement
+58,The web interface is done using CSS and bootstrap which makes it possible to use the system on mobile phones.,Non-Security Requirement
+58,The proposed system is efficient as it is based on the most secure and efficient encryption algorithms.,Non-Security Requirement
+58,PDP reduces the amount of time and computational efforts that would be required if the data owner was to download the data and then check if the data was modified manually.,Non-Security Requirement
+58,The system shall be user friendly and make it easy for the users to navigate through the web materials.,Non-Security Requirement
+58,The system shall not keep the data owners waiting for long time while waiting for it to process their requests and respond.,Non-Security Requirement
+58,The system shall be interactive and provides help information to help the clients and give them guidance on how to use the system.,Non-Security Requirement
+58,It must be portable in such a way that it can be usable on different devices with different screen sizes without difficulties.,Non-Security Requirement
+58,"The system enhances security through the use of more secure and efficient enciphering algorithms, that is Advanced encryption standard with a 256-bit key and Elliptic curve cryptography.",Confidentiality
+58,"The system shall implement a combination of cryptographic algorithms that are secure and have proven to be unbreakable by the current technologies, hence using these algorithms collectively strengthens the security of the system.",Immunity
+58,The proposed system is meant to use a two-factor user authentication system which ensures that only the registered and legitimate user is able to access the system and upload or view the data.,Authentication
+58,"The system shall ensure that once the account holder has provided a correct login password, he or she will receive a OTP or code sent either via the email or via the data owner’s mobile phone depending on their settings.",Authentication
+58,The system security shall add an extra layer of defense making it difficult for an adversary to successfully gain unauthorized access to the system and compromise the integrity of the stored data.,Integrity
+58,The system has got an audit or logging mechanism which enables the user to check and view if there were other malicious activities that have been happening when after they logged out of the system.,Auditing
+58,The system shall be able to show a section which displays the last time a user logged in the system and a summary of the activities they did on the system upon logging in.,Auditing
+58,The system implements a PDP scheme which allows the user to audit and check if the untrusted server or an adversary did not compromise the integrity of the uploaded data.,Auditing
+59,The system shall be an E-government content management system,Non-Security Requirement
+59,The system shall implement authentication using PKI.,Authentication
+59,The system shall allow a user to register through sponsorship from relevant Human Resources.,Authorization
+59,The system shall allow a user to log into system and authenticated.,Authentication
+59,The system shall allow a user to view content or dashboard.,Authorization
+59,The system shall allow a user to manage their own password.,Authorization
+59,The system shall allow a user to search for resources.,Non-Security Requirement
+59,The system shall allow a user to do CRUD operations on record.,Non-Security Requirement
+59,"The system shall allow a user to be authenticated through the use of digitally signed certificates, and again single-sign-on functionality will be fused into the system to allow once off authentication as long as the session is deemed active and valid.",Authentication
+59,The system shall allow user authentication process to be done through  trusted parties via the internet,Authentication
+59,The system shall reduce the occurrence of failure in the system.,Survivability
+59,"The system will be using local Microsoft based certificates, thus the intention is to ensure availability of the certificate authority at all times.",Availability
+59,"To on the system, The system shall provide redundancy to avoid a single point of failure and reduce interruptions which will render the system unusable.",Availability
+59,The system will employ encryption at the database side and use HTTPS when accessing networked resources over the internet.,Confidentiality
+59,"The system shall implement a policy on technical issues like renewal of certificates and lost eIDs, to cater for all eventualities.",Non-Security Requirement
+59,The system will work across platforms taking advantage of web browsers since it will be portal based.  This entails that the EGOVAUTH system will be portable as long as there is internet connectivity.,Non-Security Requirement
+60,The system shall offer FuGUI statistical presentation of email spam detection and filtered emails.,Non-Security Requirement
+60,The system shall allow storage of Emails in different folders as spam and ham emails.,Non-Security Requirement
+60,The system shall enable user interaction to move to spam as Blacklisting and move to Ham folder as whitelisting.,Non-Security Requirement
+60,PlutoMail will offer spam protection at server level and eliminates the need to install and update antispam software on each desktop.,Immunity
+60,"PlutoMail offer a fast set-up and a high spam detection rate using Bayesian analysis and other methods – no configuration required, very low false positives through its automatic whitelist",Non-Security Requirement
+60,The system is able to automatically adapt to the email environment to constantly tune and improve spam detection.,Maintainability
+60,"The system shall enable sorting of spam to users’ junk email folders.  Reporting, mail archiving, monitoring and POP3 downloading.",Non-Security Requirement
+60,The PlutoMail will have scalable speed to meet the response time and performance targets.,Non-Security Requirement
+60,The system shall be able to serve multiple users concurrently without any delay or unrealistic waiting time for a response.,Non-Security Requirement
+60,The system shall be efficient to use that it takes less time to accomplish a particular task.,Non-Security Requirement
+60,The system shall be easy to learn that its operation can be learned by observing the software or system.,Non-Security Requirement
+60,The system shall simplify business operations.,Non-Security Requirement
+60,"The system shall provide a user with an interactive Email client that will allow them to send, receive and archive emails with destiny folder that will separate legitimate emails and illegitimate emails.",Non-Security Requirement
+60,The system shall be able to allow the model as it learns new features it should also be able to learn in real-time from user actions like moving an email to spam and from spam folders interchangeably.,Non-Security Requirement
+60,The interface will have to satisfy these objectives or requirements on any device and platform.,Non-Security Requirement
+60,The system shall allow a user to send email.,Non-Security Requirement
+60,The system shall allow a user to check new email.,Non-Security Requirement
+60,The system shall allow a user to delete email.,Non-Security Requirement
+60,The system shall allow a user to view spam.,Non-Security Requirement
+60,The system shall allow a user to move email to or from spam folder.,Non-Security Requirement
+60,The system shall allow a user to view statistical report of the filter engine and possible sources of trouble over periods.,Non-Security Requirement
+61,The system shall allow doctors to register and create an account and upon registration allow the system to generate the doctors’ public and private keys.,Non-Security Requirement
+61,The system shall allow the radiologist to compress the images using optimized lossless compression methods.,Non-Security Requirement
+61,"The system shall allow the radiologist to, encrypt and upload the images to the cloud.",Confidentiality
+61,The system shall enable the radiologist to verify the integrity of stored images through the PoR functionality.,Integrity
+61,"The system shall allow the doctors to download, decrypt and decompress the images.",Non-Security Requirement
+61,The system can perform well in the web environments and also with huge files.,Non-Security Requirement
+61,The system shall allow multiple clients to login and save their files to the remote server.,Non-Security Requirement
+61,The system shall be user friendly and easy to use as it is based and implemented on a website and has an interactive interface.,Non-Security Requirement
+61,The system has clearly defined links and buttons that show the various functionalities that the user may require.,Non-Security Requirement
+61,"System shall provide access only to legitimate users, resist unathorised users, accidental or unintended usage.",Authorization
+61,The system shall be a simple and attractive website with a clear presentation of elements.,Non-Security Requirement
+61,The system shall be user sociable and make it easy for the users to navigate through the web materials.,Non-Security Requirement
+61,"The system shall be responsive, not keeping the data owners waiting for long time while waiting for it to process their requests and respond.",Non-Security Requirement
+61,The system shall be interactive and provides help information to help the clients and give them guidance on how to use the system.,Non-Security Requirement
+61,The system shall be portable in such a way that it can be unable on different devices with different screen sizes without difficulties.,Non-Security Requirement
+62,The system shall allow Cases Reported to be recommended to the closest police station.,Non-Security Requirement
+62,The system shall allow Analysis of locations prevalent crime using crowd-sourced data and reports data.,Auditing
+62,"The system shall allow local Law Enforcement Agencies to track cases, location of reporter, receive crimes reported based on the reporter’s current location.",Non-Security Requirement
+62,The system shall allow the publishing and viewing of Wanted/Missing Persons.,Non-Security Requirement
+62,The system shall allow the Submission and responding of complaints and alerts.,Non-Security Requirement
+62,The system shall allow users to track case progress on previously reported cases.,Non-Security Requirement
+62,The system shall allow users to call the nearest police station in situations of emergency using their live location.,Non-Security Requirement
+62,The system shall accommodate high traffic and be able to maximize its performance without glitches since the system will be used by the nation as a whole hence the users shall be many and using it concurrently.,Non-Security Requirement
+62,The system application must be on very high standard servers to accommodate the huge amount of data and requests for access to the server from a large number of users at the same time.,Non-Security Requirement
+62,The system database must be located in a special secure server and must be backups to other servers directly at specific times to avoid loss and damage of data,Survivability
+62,The system shall minimize access to the system at the police side to only authorized police officers.,Non-Security Requirement
+62,"The system shall allow the user to learn, operate, prepare inputs and interpret outputs through interaction with the software system easily without any complications.",Non-Security Requirement
+62,"The system shall meet user’s needs regarding ease of entry, ease of learning, ease of handling, likability, and possible metrics.  Usability",Non-Security Requirement
+62,"The system shall be available at all times, meaning the user can access it using a device application which addresses the user concern for how dependable the system is during normal operating times.",Availability
+62,"The system must be considered downtime impact on the business, transport unavailability and minimizing unavailability.",Availability
+63,The system shall allow a user to listen for any port scan on university WIFI network.,Intrusion Detection
+63,The system shall allow a user to block internet to the computer doing port scanning.,Immunity
+63,The system shall allow a user to push warning script to the rogue node.,Non-Security Requirement
+63,The system shall allow a user to check netstat and recent network connections to see if rogue node it a victim of pivoting and if so trace the attacking machine.,Auditing
+63,The system shall allow a user to recover unique identifiers of the node which was used to generate the node’s unique ID/fingerprint upon registration when the owner entered/joined the university with it,Auditing
+63,The system shall allow a user to note hostname of rogue node as well as the SSID of the network it is connected to as to know from which section on campus is the attack being done.,Non-Security Requirement
+63,The system shall allow a user to check with students laptop and university PC register and search for device matching the rogue node and corresponding student and student personal details.,Non-Security Requirement
+63,The system shall allow a user to display message on rogue note screen warning the student by name that port scanning is not allowed and this is automatically added to the student’s record if such an offence is repeated more than once.,Non-Security Requirement
+63,The system shall allow a user to generate monthly reports which can be viewed by network admin when necessary.,Non-Security Requirement
+63,The system shall allow background processes to be monitoring for any scan and relaying information to the registry about any unusual activities.,Intrusion Detection
+63,The system shall allow time to fetch student details from the database to be 2 seconds (To be tested during development)’.,Non-Security Requirement
+63,The software will work as long as the server upon which it is installed in running.  There are no time limits to using the software; however it is also possible to stop the software from running should there be need.,Non-Security Requirement
+63,"The software is a safety-critical one and is used to perform last line of defense protection against attacks, since defects in safety-critical software can lead to serious service disruption or server down time.",Immunity
+63,The software depends on the operating system speed and efficiency in its execution.,Non-Security Requirement
+63,The system’s listening for scanning is done while listening to the OS activities.,Auditing
+63,"The system does not continuously interact with the database, it does seek student information from the university database only when the administrator requests.",Non-Security Requirement
+63,The capacity to do things right will depend on the monitoring tasks definition.,Non-Security Requirement
+63,"The software will look at port scanning only on the host it will be deployed on, this will devote all the listen to one part of the many policies in a computer.",Intrusion Detection
+63,"The software will undergo all types of testing like, performance testing, stress testing and many others",Non-Security Requirement
+63,"The product can be corrected by updates, patches and with newer versions when required.",Maintainability
+63,HID is designed to work on windows platform from Windows 7 and any later version of windows but the software needs some adjustments for it to work on Linux platform.,Non-Security Requirement
+63,The software is delivered with a user manual and once installed the software is easy to run.,Non-Security Requirement
+63,The user of the software who is the administrator logs in and sets the software to run and give desired alerts from PCs scanning the server.,Non-Security Requirement
+64,The system will permit user credentials registration.,Non-Security Requirement
+64,The system shall allow a debit/credit card to be activated.,Non-Security Requirement
+64,The system shall allow buying patterns of the purchases to be analyzed.,Non-Security Requirement
+64,The system shall allow anomalies to be curbed after detection.,Immunity
+64,The system allows user re-verification by the usage of AVS and distinct security questions.,Authentication
+64,The system’s time to react to tolerating the exchange to happen or dismissing it hindering the card and cautioning the head be brief in order to advance an easy to understand framework.,Non-Security Requirement
+64,The system shall offer high throughput which is the yield in respect to the measure of going through a framework from contribution to yield.,Non-Security Requirement
+64,The framework should exhibit a high rate of work handling and that of administrations’ clients.,Non-Security Requirement
+64,"The system shall enable administration services from login, doing the exchange and in addition client re-verification.",Non-Security Requirement
+64,The framework ought to be accessible wherever it is required.  At whatever point the clients needs to make a purchase,Availability
+64,The system shall provision good quality online services making it easy to use since an up-front user interface will be delivered.,Non-Security Requirement
+64,The main system is centered around security on online transactions hence it is secure.,Confidentiality
+65,The System shall be able to calculate maximum soil water deficit.,Non-Security Requirement
+65,The System shall be able to control a water pump for the application of water to the crops being irrigated.,Non-Security Requirement
+65,The System shall be able to save water by reducing water applied to plants.,Non-Security Requirement
+65,The System shall be able to autonomously schedule irrigation without farmer input.,Non-Security Requirement
+65,The system should be simple and user friendly.,Non-Security Requirement
+65,The system should allow for quick error recovery.,Survivability
+65,The system user interface should be almost self-explanatory.,Non-Security Requirement
+65,The system shall be compatible with different desktop platform.,Non-Security Requirement
+66,"The System shall allow creation of users (Administrator, Lecturer, Student) accounts.",Non-Security Requirement
+66,The System shall be able to allow lecturer to add students’ final marks.,Non-Security Requirement
+66,The System shall be able to allow student to view final results and degree class.,Non-Security Requirement
+66,The System shall be able to allow students to view recommended careers for them.,Non-Security Requirement
+66,The career recommender should be simple and user friendly.,Non-Security Requirement
+66,The system should allow room for quick error recovery.,Survivability
+66,The user interface should be easy to navigate and should be self-explanatory.,Non-Security Requirement
+67,The system shall be able to calculate performance of each user.,Non-Security Requirement
+67,The system shall be able to simulate road rules diagrams.,Non-Security Requirement
+67,The system shall be able to save user profile of each user.,Non-Security Requirement
+67,The system shall be able to randomize scenes so that a user cannot predict the next scene,Non-Security Requirement
+67,The simulator should be simple and user friendly.,Non-Security Requirement
+67,The system should allow for quick error recovery.,Survivability
+67,The user interface should be almost self-explanatory.,Non-Security Requirement
+67,The user interface should be easy to navigate and should be self-explanatory.,Non-Security Requirement
+68,The system shall be able to accept data from previous projects for the learning process.,Non-Security Requirement
+68,The system shall be able to give the cost engineers a platform to add features and necessary data about a desired project.,Non-Security Requirement
+68,The system shall be able to compute construction cost estimate based on data and features fed by the cost engineer.,Non-Security Requirement
+68,The system shall be able to display final cost estimate for the cost engineers.,Non-Security Requirement
+68,The model should produce estimates very early i.e. it should be able to produce an estimate within the very day you receive and feed requirements to it as the training process would have been done already.,Non-Security Requirement
+68,The system shall limit typing for the cost engineers or contractors through the use of radio buttons and drop-down menus.,Non-Security Requirement
+68,The interface should be clear enough and simple to understand for its designated users.,Non-Security Requirement
+69,This system provides ability to register a mother who comes to the Healthcare Centre for the first time.,Non-Security Requirement
+69,The system shall register a new baby and its details linked to the mother.,Non-Security Requirement
+69,The system shall retain records for all babies a mother will have subsequently.,Non-Security Requirement
+69,The system shall monitor a baby’s growth.,Non-Security Requirement
+69,"The system shall allow a user to view mother or baby details, to add new information and update records.",Non-Security Requirement
+69,The system shall allow a user to view the progress of a baby from birth to postnatal visits.,Non-Security Requirement
+69,The system shall allow monitoring of growth and healthcare issues pertaining to a baby and its mother.,Non-Security Requirement
+69,"This system will provide the user with a notification on account information updates, scheduled review dates, disease outbreaks, health practitioners advice and hints on practicing proper baby health care.",Non-Security Requirement
+69,"The dispatching mechanism will employ sms, blog chats and email",Non-Security Requirement
+69,The system can perform well in the web environments catering for all mothers nationwide without encountering major challenges.,Non-Security Requirement
+69,The system in terms of responsiveness is a real time system such that clients can easily access medical records of baby’s at any given point in time.,Availability
+69,"The system will be used at a national level offering reliability, however, it is hard to balance development time but it provides maturity, fault tolerance and recoverability.",Survivability
+69,The system shall be easy to use and user friendly as it is targeted at all mothers both literate and illiterate.,Non-Security Requirement
+69,The system is an efficient system that has the best operational performance relieving both nurses and mothers of the time-consuming nature in provision of services in health facilities.,Non-Security Requirement
+69,The system is a very secure system with log on credentials allowing access to only authorised members. It ensures that information is kept secured at every moment and only the right people have access to records.,Authorization
+69,The system is user friendly and easy to navigate.,Non-Security Requirement
+70,The system shall be able to predict fraudulent and non-fraudulent transactions in real time.,Non-Security Requirement
+70,The system shall be able to store transaction information.,Non-Security Requirement
+70,The system should be simple and user friendly.,Non-Security Requirement
+70,The system should allow for error recovery.,Survivability
+70,The user interface shall be almost self-explanatory.,Non-Security Requirement
+71,"The system should provide a functionality to allow the user to view and read temperature, humidity and soil moisture content states of the plants from nursery stage up to Harvesting.",Non-Security Requirement
+71,The system should provide an interface that is easy to read the state of affairs from a remote place for example in the field or nursery.,Non-Security Requirement
+71,The system should also be able to notify the user if there is any change in the conditions i.e. drop or rise that is any anomaly should be notified to the user of the system.,Non-Security Requirement
+71,The system should keep record of time and dates to facilitate data analytics.,Non-Security Requirement
+72,The system shall offer secured web application SQL and XSS scripting vulnerabilities scanner.,Immunity
+72,The system shall have the capability to inspect the SSL certificate of a given web application or a website.,Non-Security Requirement
+72,The system shall perform a footprint analysis to determine what network services and/or software programs (including versions and patch levels) run on the target.,Non-Security Requirement
+72,"The system finds indicators (patterns, attributes) of, or to exploit vulnerabilities known to exist, in the detected services / software versions",Intrusion Detection
+72,"The system shall report the findings, after detecting and analysing the vulnerabilities",Non-Security Requirement
+72,"The system shall verify the SSL certificate on a given web server to make sure it is correctly installed, valid, trusted and doesn't give any errors to any of the users.",Integrity
+72,The system connects to web application server and displays the results of the SSL connection including what SSL certificate is installed and whether it gives out the correct intermediate certificates.,Authentication
+72,The  system shall report the findings of the SSL certificate phase.,Non-Security Requirement
+72,"The system shall create hashes of the passwords and store them upon signing up, once a user types password(s) in plain text format.",Confidentiality
+72,The system shall give the user an option to reset a forgotten password of an existing username by e-mail.,Authentication
+72,The system users shall be able to access the system using an existing hard to guess password.,Authentication
+72,The system ensures that the user is properly authenticated for every system access.,Authentication
+72,The system shall provide a user with the option to encrypt and decrypt data.,Confidentiality
+73,The system shall allow an employer to add speech commands.,Non-Security Requirement
+73,The system shall receive speech input from a microphone.,Non-Security Requirement
+73,The system shall activate known commands on speech command dictation.,Non-Security Requirement
+73,The system shall respond to users via voice synthesis and graphical displays.,Non-Security Requirement
+73,The system must be fast at detecting speech commands and using windows speech algorithms and multithreading will help to achieve this,Non-Security Requirement
+73,The system shall execute its tasks accurately when issued a command. Testing will ensure that all functions are properly included.,Integrity
+73,"The system shall be self-protective and failure proof, exception handling will ensure that the system is fail safe and gracefully stops under error conditions.",Immunity
+73,The system shall be very simple to use. Simple voice instructions will assist users with operation guidelines.,Non-Security Requirement
+74,Employees shall be identified by a 6 character password.,Authentication
+74,System shall start a clock when an employee logs in and stop the clock when employee logs out.,Non-Security Requirement
+74,System shall add up all hours worked by an employee per month.,Non-Security Requirement
+74,System shall calculate the salary of each employee at the end of a month.,Non-Security Requirement
+75,The system shall allow a customer to register,Non-Security Requirement
+75,The system shall allow the customer to upload documents.,Non-Security Requirement
+75,The system shall allow verification and validation of the documents.,Non-Security Requirement
+75,The system shall enable block initiation and new block (record) addition onto Blockchain.,Non-Security Requirement
+75,The system shall enable data multiple replications.,Survivability
+75,"The system shall allow the average time taken to finish level 1 verification, add a new block onto the chain and displaying update notifications to be minimal.",Non-Security Requirement
+75,The system shall allow minimal delays between uploading and viewing the data irrespective of the number of operations executing.,Non-Security Requirement
+75,"The system shall non-technical personnel with the most basic understanding of, web browsing and the internet to be able to use the system.",Non-Security Requirement
+76,The system shall be able to capture and verify client KYC information.,Non-Security Requirement
+76,The system shall store client KYC information in decentralised database using blockchain.,Non-Security Requirement
+76,The system shall perform real time updating and processing of KYC information depending on the changes made to client KYC profile.,Non-Security Requirement
+76,The system shall send requests to clients to allow for consent of use of clients’ KYC information.,Non-Security Requirement
+76,The website shall allow any updating of a client’s KYC information.,Non-Security Requirement
+76,To system shall allow changes to be made in an authorised manner,Integrity
+76,The system shall be able to show clients KYC information to authorised users.,Authorization
+76,The system shall allow secure storage of client information.,Confidentiality
+76,The system shall be able to send an alert message.,Non-Security Requirement
+76,The system shall ensure that the embedding module as well as the scanning tool will offer relatively good performance and resource behaviour due to the design implemented with efficiency in mind.,Non-Security Requirement
+76,The system shall use simple to understand commands for user operation and the same will apply to the querying and editing segments.,Non-Security Requirement
+77,The system shall allow capturing of the National ID for a person the stand is issued to.,Non-Security Requirement
+77,"The system shall allow capturing of stand details such as location, district, ward and stand number.",Non-Security Requirement
+77,The system shall allow council to select the location on Google maps or manually enter coordinates of the location of the stand.,Non-Security Requirement
+77,The system shall communicate with the Django API to get the corresponding Ethereum address of the entered National ID.,Non-Security Requirement
+77,The system shall create a transaction sent to the Ethereum protocol.,Non-Security Requirement
+77,The transaction’s digital signatures are validated by the Ethereum protocol.,Authentication
+77,The transaction data is validated by the smart contract.,Authentication
+77,The system user interface shall communicate with the Blockchain Land Registry smart contract using web3.js.,Non-Security Requirement
+77,The Blockchain Land Registry system smart contract stores the data.,Non-Security Requirement
+77,The smart contract issues a token based on the ERC721 interface for Ethereum blockchain.,Non-Security Requirement
+77,The smart contract issues the block member in which the transaction was mined in.,Non-Security Requirement
+78,The system shall prompt the user to identify themselves by supplying a username and password.,Authentication
+78,The system shall allow the administrator to assign roles to users.,Authorization
+78,The system shall apply real-time monitoring of data being accessed.,Non-Security Requirement
+78,The system shall notify the administrator of who accesses the system in case a data breach occurs.,Auditing
+79,The system shall enable users such as medical practitioners to enter data into the system,Non-Security Requirement
+79,The system shall allow data input into the system to be encrypted before being sent to the database instance on our cloud server for storage.,Confidentiality
+79,The system shall enable users to retrieve the data on demand including in cases of emergency where it should be retrieved and decrypted before it can be accessed by the medical practitioner.,Confidentiality
+79,The system shall be highly usable to ensure that in cases of emergency records can be retrieved on demand.,Non-Security Requirement
+79,The system shall ensure that non-technical users like medical practitioners can interact with it with easy.,Non-Security Requirement
+79,The system shall be designed with ease of access in mind as the data may be needed in emergency situations.,Availability
+79,The system shall allow that as the number of patient records increases with time and the capacity of the system to hold these records must also increase as the records increase.,Maintainability
+79,The system shall have high availability in such a way that it remains accessible online even during maintenance.,Availability
+79,The system operation shall be fast both in capturing details and retrieving data.,Non-Security Requirement
+79,The system shall ensure that the system records shall be encrypted and stored in the cloud as cyphertext.,Confidentiality
+79,The system processes such as encryption and decryption shall not slow down the system.,Non-Security Requirement
+79,The system shall be deployed over the cloud and accessible both on the web and mobile platforms for portability.,Non-Security Requirement
+79,The system shall maintain audit logs,Auditing
+79,The system log data shall be maintained without burdening the users.,Non-Security Requirement
+80,The system shall allow the administrator to log in to access the system.,Authentication
+80,The system shall enable loading/ feeding video files for processing into the system.,Non-Security Requirement
+80,The system shall enable motion detection,Non-Security Requirement
+80,The system shall enable facial recognition.,Authentication
+80,The system shall enable face identification through details about that person if he/she is an employee.,Authentication
+80,The system shall allow a new systems administrator to be able to use it without a steep learning curve.,Non-Security Requirement
+80,The system components shall be built with reusability so it can be integrated into other systems.,Maintainability
+80,The system shall process the video footage in reasonable time.,Non-Security Requirement
+80,The system shall ensure integrity and consistency in all its processes.,Integrity
+80,The system shall be able to correctly identify facial prints with subtle margins of error.,Non-Security Requirement
+80,The system shall guarantee the privacy of user data at all times.,Confidentiality
+81,The system shall allow users to create a cloud account.,Non-Security Requirement
+81,The system shall allow people to connect to their accounts after they initially register with the system and sign in to access it.,Authorization
+81,The system shall allow users to answer questions on their profile after they are requested to fill in questions at registration which will be used as challenge questions when password is forgotten.,Authentication
+81,The system shall allow users to upload data files of any type to their cloud accounts with a description of not less than 5 words.,Non-Security Requirement
+81,The system shall allow users to download files when they want to use them upon answering correctly the randomly generated questions from their profiles.,Authentication
+81,The system shall allow authorised users to manage their files that is update and delete data from their accounts.,Authorization
+81,The system shall generate decoy files to supply to an intruder whenever a suspicious download is detected.,Immunity
+81,The system shall provide short response time on the services offered.,Non-Security Requirement
+81,The system shall provide ease of use.,Non-Security Requirement
+81,The system shall be clearly documented so as to allow easy maintenance on different environments on which the system will be installed.,Maintainability
+81,The system shall allow be compatible with various platforms.,Non-Security Requirement
+81,The system shall allow only authorised users to access information and it shall protect users’ data from intruders.,Authorization
+82,The system shall allow the student to experience single sign on across the university’s web services.,Authentication
+82,The system shall be able to allocate resources to the actual student who has requested the service.,Authorization
+82,The system shall be easy to use and adopt as students have to login only once.,Non-Security Requirement
+82,The system shall provide a secure student authentication and authorisation by using security SAML tokens containing assertions about a subject for communication between trusted parties.,Authentication
+83,The system shall use symmetric key encryption AES and asymmetric encryption key on the browser/client side to secure confidentiality of information.,Confidentiality
+83,The system shall send notification texts on recipient’s mobile phone.,Non-Security Requirement
+83,The system shall distribute keys for the RSA digital signature.,Non-Security Requirement
+84,The system shall use RFID scanner to capture the details of every passenger upon boarding the bus.,Non-Security Requirement
+84,The system shall provide a comprehensive web interface to be used to track buses on their routes.,Non-Security Requirement
+84,The system shall detect an accident upon impact and will automatically send an alert (SMS) to a designated phone.,Non-Security Requirement
+84,"The system shall provide a verification procedure, where the administrators will try to make contact with the specific bus in order to verify whether an accident has indeed taken place and the level of response required.",Non-Security Requirement
+84,The system shall make use of google maps to all administrators to identify and alert nearest emergency services.,Non-Security Requirement
+84,The performance of the system shall be measured by the overall effectiveness of the system in terms of its reaction time and availability.,Non-Security Requirement
+84,The system shall be deployed on web platform and will require an internet connection.,Non-Security Requirement
+84,The system shall take initial Load time depending on the strength of the internet connection which also depends on the media from which the apps run from,Non-Security Requirement
+84,The system shall provide an easy to use GUI for tracking,Non-Security Requirement
+84,"The system shall use simple, easy to use devices for verification and alerting",Non-Security Requirement
+84,The system shall be implemented for geo-fencing to ensure that the buses do not divert from their scheduled routes,Non-Security Requirement
+84,GPS tracking feature shall enable real-time fleet-management.,Non-Security Requirement
+85,The system shall be able to capture all the data about an individual.,Non-Security Requirement
+85,The system shall process the data received and generate an md5 hash of the data.,Integrity
+85,The system shall generate a QR code with the md5 hash.,Non-Security Requirement
+85,The system shall differentiate systems that represent different stages of life.,Non-Security Requirement
+85,The system shall report when a form of identity theft is noticed.,Intrusion Detection
+85,The system shall blacklist any user that has done identity theft.,Immunity
+85,The system shall perform well in an online environment and also can accept data faster than the traditional manual system.,Non-Security Requirement
+85,The system shall also allow multiple clients to login and book different appointments and allocate different time for each user,Non-Security Requirement
+85,The system shall be usable and implemented on website and has an interactive interface,Non-Security Requirement
+85,The system shall have visibly defined flow and buttons that show the different functionalities that the user may require.,Non-Security Requirement
+85,"The system shall be maintainable as it can be integrated with other systems easily, can be modified or have its components reused on other platforms.",Maintainability
+85,The system shall ensure confidentiality of vital personal information collected at all the system’s controllers.,Confidentiality
+85,The system shall ensure that personal information is not displayed to the public but is encoded in a QR code,Confidentiality
+85,The system shall provide the integrity service through use of md5 hash values to prevent unauthorised modification,Integrity
+85,The system shall that the information collected from the previous stage of life should be readily available in any stage and whenever it is required by the rightful user,Availability
+85,The system shall provide a user friendly and interactive interface that is easy to navigate,Non-Security Requirement
+85,The system shall be responsive to user requests and process in real-time.,Non-Security Requirement
+85,The system shall be interactive and provide help information and guidance to the users.,Non-Security Requirement
+86,The system shall hash the passwords using HMAC,Confidentiality
+86,The system shall generate Using Time-based Passwords via the Google- Authenticator Application.,Authentication
+86,The system shall authenticate the user with username and password.,Authentication
+86,The system shall allow a user to register and log in.,Authorization
+86,The system shall validate user passwords.,Authentication
+86,The system shall ensure that the password is verifiable whenever they want to log in,Authentication
+86,The system shall allow only the legitimate user to modify stored information,Integrity
+86,The system shall provide functionality with ease-of-use,Non-Security Requirement
+86,The system shall allow the bank server to verify the credentials of users when logging in for a short period of time.,Authentication
+86,The system server shall generate the TOTP value that lasts for the specified amount of time.,Authentication
+86,The system generated TOTP shall be a unique passcode that changes after an interval of 30 seconds.,Authentication
+86,The system shall enable password changing in a specified time.,Authentication
+86,The system shall enable fast transmission of information between bank server and the dataset server.,Non-Security Requirement
+86,The system shall have an operational manual to guide users on how to use the system.,Non-Security Requirement
+86,The system shall provide ease of use even to non-technical users.,Non-Security Requirement
+86,The system shall enable users to learn to use the system with minimum training required.,Non-Security Requirement
+87,The system shall enable a visible watermark to be used together with the email client.,Non-Security Requirement
+87,The system shall be given a platform to select a unique watermark that will be inserted onto a document to protect data by providing ownership to the rightful people.,Authorization
+87,The system shall allow a user to log into his or her own account providing his or her own email address and password.,Authentication
+87,The system shall allow an authenticated user to insert a watermark on a document which will be in PDF format.,Authorization
+87,The system shall prevent manipulation of the watermark by an unauthorised user.,Authorization
+87,The system shall allow fast speed in embedding a watermark and sending it to the intended recipient.,Non-Security Requirement
+87,The system shall have an operation manual to guide the users on how it works.,Non-Security Requirement
+87,The system shall provide an ease to use interface requiring minimum training.,Non-Security Requirement
+87,The system shall   provide authentication service for all users before they can be allowed to embed a watermark through use of an email client.,Authentication
+87,The system shall be able to be operated on various platforms.,Non-Security Requirement
+88,The system shall encrypt and decrypt files over a wireless connection.,Confidentiality
+88,The system shall be able to do random check on connection.,Availability
+88,The system shall allow automatic locking after connection is lost.,Immunity
+88,The system shall be able to register wireless connection.,Non-Security Requirement
+88,The system shall authenticate all users.,Authentication
+88,The system shall be able to meet all workload with a short reaction time.,Non-Security Requirement
+88,The system shall provide guidance on how to secure a file.,Non-Security Requirement
+88,The system shall allow files to be accessible only to authorised personnel.,Authorization
+88,The system shall provide Two Factor Authentication.,Authentication
+88,The system shall encrypt files using AES algorithm.,Confidentiality
+89,The system shall be able to filter outgoing traffic if it contains proxy related request.,Immunity
+89,The system shall  be able to filter incoming traffic if it is from a proxy server.,Immunity
+89,The system shall   be able to deny websites listed in the database.,Immunity
+89,The system shall notify administrators of a proxy requesting IP address or identity.,Intrusion Detection
+89,The system shall  ensure that the firewall should be able to withstand any load of traffic given to it and be able to filter it efficiently.,Survivability
+89,The system shall be user friendly to administrators.,Non-Security Requirement
+89,"The system shall resist unauthorised, accidental or unintended usage and provide access only to legitimate users.",Authorization
+89,The system shall allow administrator to view IP address.,Authorization
+89,The system shall  display message for blocked website to user.,Non-Security Requirement
+89,The system shall   notify administrator through SMS.,Non-Security Requirement
+89,The system shall  show warning to users.,Non-Security Requirement
+89,The system shall  allow administrator to make changes.,Authorization
+90,The system shall be introduced in each representative’s mobile device to screen the gadget’s applications and record the activities performed by the gadget.,Auditing
+90,"The system shall analyse the caught activities, check for any approved utilisation and afterwards give a warning to the framework head by transferring the data on the web.",Non-Security Requirement
+90,The system shall  allow the framework executive to sign on to the site keeping in mind the end goal to see the warning messages.,Authorization
+90,The system shall be reliably used on any device that meets the hardware and software requirements defined.,Non-Security Requirement
+90,The system shall  be compatible with any Android device.,Non-Security Requirement
+90,The system’s QoS shall guarantee its availability at  99.9% uptime.,Availability
+90,The MedX system shall  be developed in Java which is platform independent making it portable.,Non-Security Requirement
+90,The system shall  guarantee confidentiality through encryption of stored data with AES.,Confidentiality
+90,The system shall  use QR codes to facilitate access granting.,Authentication
+91,The system shall  permit user credentials registration.,Non-Security Requirement
+91,The system shall  enable activation of credit or debit cards.,Non-Security Requirement
+91,The system shall  enable buying patterns to be analysed.,Non-Security Requirement
+91,The system shall  allow for anomalies to be curbed after detection.,Intrusion Detection
+91,The system shall perform user re-verification using AVS and distinct security questions.,Authentication
+91,"The system shall  allow the time to react to tolerating the exchange to happen or dismissing it, hindering the card and cautioning the head to be brief so as to advance an easy to understand framework.",Non-Security Requirement
+91,"The framework shall  exhibit a high rate of work handling and that of administrations’ client from login, during the exchange and client re-verification.",Non-Security Requirement
+91,"The framework shall  be accessible, wherever and whenever a client needs to make a purchase.",Availability
+91,The framework shall allow for a short information transmission.,Non-Security Requirement
+91,The system shall  allow for provision of good quality online services making it easy to use since an interactive GUI will be delivered.,Non-Security Requirement
+91,The system shall  provide mechanisms for the security of online transactions.,Confidentiality
+92,The system shall  restrict illegal sharing of video content protected by copyright providing a secure algorithm for downloading and playback.,Authorization
+92,The system server shall  be able to encrypt video content before it is downloaded.,Confidentiality
+92,The system shall ensure that the user can only download if registered with the server.,Authorization
+92,The system server shall be able to generate unique transaction IDs after every purchase or free download.,Non-Security Requirement
+92,"The system shall   ensure that the transaction ID, UUID and storage serial should be used for encryption by the server and decryption by the client.",Non-Security Requirement
+92,The system shall   ensure that the client generates the symmetric key used for encryption by the server.,Non-Security Requirement
+92,The system shall enable the client to decrypt video content to a virtual file and parse the location to media players.,Confidentiality
+92,The system shall   enable the virtual file to be deleted once the client application is closed. Functionality,Non-Security Requirement
+92,The system encryption and decryption algorithms shall be fast enough to decrypt the video and provide it for playback in the shortest time after a click .,Non-Security Requirement
+92,The system shall be easily integrated with the available video players.,Non-Security Requirement
+92,The proposed algorithm shall  be able to be implemented by numerous legally operating online video.,Non-Security Requirement
+92,The system shall  give each user who purchases a copy of a video a lifetime access right to authentic copy the video.,Authorization
+92,The system shall deny access to unauthorised users to redistribute the copy they legally purchase.,Authorization
+92,The system shall  distribute authentic copies of each supplied video.,Integrity
+93,The system shall  encrypt and decrypt files using a wireless connection.,Confidentiality
+93,The system shall  be able to make random check on the connection.,Non-Security Requirement
+93,The system shall  lock automatically after the connection is lost.,Immunity
+93,The system shall  be able to register wireless connection.,Non-Security Requirement
+93,The system shall be user friendly.,Non-Security Requirement
+93,The system shall offer user authentication before any user is granted access to the services.,Authentication
+93,The system shall offer confidentiality through encryption with AES.,Confidentiality
+93,The system shall meet all workload with a fast response time while maintaining security.,Non-Security Requirement
+93,The system shall ensure the wireless connection enables fast response time which is the time it takes for the mobile phone and laptop to connect to access files.,Non-Security Requirement
+93,The system shall not affect the operation of any applications on the laptop or mobile phone.,Non-Security Requirement
+93,The system shall be flexible and adapts to changes.,Maintainability
+93,The system shall be available to secure the files from unauthorised users.,Availability
+93,The system shall provide guidance as to how to operate and manoeuvre through it and produce wanted results.,Non-Security Requirement
+93,The system shall  provide Two Factor Authentication.,Authentication
+94,The system shall  provide an invisible digital watermark based on Discrete Wavelet Transformation.,Non-Security Requirement
+94,"The system shall  encompass factors of complex computations, robustness and security.",Survivability
+94,"The system shall  ensure the digital watermark agency is able to dispatch agents, collect and report the processed information from the visited hosts within the network.",Non-Security Requirement
+94,The system shall be able to guide the agent’s movement by allowing the digital watermark agency to take note of the reports and to create a mutual knowledgebase .,Non-Security Requirement
+94,The system’s digital watermark agency shall control the remote network as an administrator and that is where the agents are stored.,Non-Security Requirement
+94,"The system shall allow that once the agents are being released, they should be able to search the watermarked images from the hosts connected within the network.",Non-Security Requirement
+94,The system shall require the agents to report the detected images to the agency’s database.,Non-Security Requirement
+94,The system shall ensure that the watermark as an essential part of the data remains even after signal processing and data manipulation including any malicious activity,Survivability
+94,"The system shall offer a high performance in the time taken by agents on searching the watermarked image, collecting and processing reports to the agency.",Non-Security Requirement
+94,The system shall provide authentication by ensuring that the agents compare the watermark keys on the detected images with the keys already stored in the agency’s database.,Authentication
+94,The system shall secure the network by SSL to encrypt sensitive data before it travels within a network and decrypt it when it arrives at an agent server.,Confidentiality
+94,The system shall ensure that the communication of the agents and the agency or server is such that only the registered agents can report to the agency.,Authorization
+94,The digital watermarking system shall be compatible will all operating systems.,Non-Security Requirement
+95,The system shall be able to sniff the traffic to and from the network in real-time.,Intrusion Detection
+95,"The system shall analyse the network traffic and detects intrusion, attacks and threats to the network.",Intrusion Detection
+95,The system shall be able to warn the network administrator about the possible occurrence of an intrusion attack and provide information regarding that attack.,Intrusion Detection
+95,The system shall block traffic to and from the network that is identified to be potentially malicious.,Immunity
+95,The system shall provide reports monthly regarding the anomalies detected.,Non-Security Requirement
+95,The system shall provide visualisation in the form of graphs.,Non-Security Requirement
+95,The system shall be able to monitor the network in real-time.,Non-Security Requirement
+95,The system shall be able to be easily transfer from one hardware or software platform to another.,Non-Security Requirement
+95,The system shall guarantee reliability and resilient to failure,Survivability
+95,The system shall be developed to be available all the time.,Availability
+95,The system shall be efficient as it will be able to do near real-time anomaly detection instead of batch processing giving results almost instantly.,Non-Security Requirement
+95,The system shall be able to detect novel attacks which current systems do not yet detect.,Intrusion Detection
+95,The system shall not require constant updating of its signature as it will be learning on its own and updating its signatures on its own.,Maintainability
+95,The system shall allow access to authorised users only.,Authorization
+95,The system shall show a panel for logs of the anomalies detected.,Auditing
+95,The systems main screen shall include HELP and Static Analysis Tabs.,Non-Security Requirement
+95,The system shall be compatible with every platform that can run a JAVA Virtual Machine.,Non-Security Requirement
+96,The system shall allow a member to spontaneously form a group of n signers using group public keys which associate the group members.,Authentication
+96,The system shall allow a user to sign a document on behalf of the group using their secret key.,Authorization
+96,The system shall allow the message digest (message + signature) to be transmitted to the recipient via email.,Non-Security Requirement
+96,The system shall allow the recipient to verify the signature using the group public key so that they will be convinced that it actually came from the organisation without the knowledge of the actual signer.,Authentication
+96,The SAG system shall perform well in web environments.,Non-Security Requirement
+96,The system shall be able to adapt to all types of applications.,Non-Security Requirement
+96,The system shall be easy to use and also user-friendly.,Non-Security Requirement
+96,The system shall be able to predict potential operational performance bottlenecks and future scalability problems.,Maintainability
+96,The system shall have good performance and resource behaviour.,Non-Security Requirement
+96,"The system shall be easy to maintain as it shall be built following best practices in documentation, complexity avoidance and good programming strategies.",Maintainability
+96,The system shall be easy to transfer from one environment to another including install ability.,Non-Security Requirement
+97,The system shall ensure that only authorised users are granted access.,Authorization
+97,"The system shall enable stakeholders to come up with sound, accurate and concrete decisions.",Non-Security Requirement
+97,The system shall allow multiple users to access it at the same time.,Non-Security Requirement
+97,The system shall enable real-time responds to agents and users.,Non-Security Requirement
+97,The system shall generate performance reports.,Non-Security Requirement
+97,The system shall be user-friendly and easy to navigate.,Non-Security Requirement
+97,The system shall allow room for error recovery,Survivability
+97,The system shall be able to identify wrong input.,Immunity
+97,The system shall have a quick response time to prevent unnecessary delays.,Non-Security Requirement
+98,The system shall have log in and log out capabilities which can be seen as the first line of security which most systems should possess for authentication and accountability purposes.,Authentication
+98,The system shall provide imaging ability so as to make a copy of the information contained on the mobile device which will be used during the forensics process as the test data source.,Non-Security Requirement
+98,The system shall have an extraction module that will be able to take out information from the image that has been created.,Non-Security Requirement
+98,The system shall have an analysis module that will use metadata contained within the extracted information to detect locational data so as to create a movement map from this information.,Non-Security Requirement
+98,The system shall require a larger memory size to increase the processing capability during imaging and extraction stages.,Non-Security Requirement
+98,The system shall provide reliability and fault tolerance through extensive stress testing,Survivability
+98,The system shall offer input validation.,Immunity
+98,The system shall ensure that the hashing and extraction modules are easy to use and have a user manual incorporated in the system.,Non-Security Requirement
+98,The system shall ensure that the embedding module and scanning tool offer relatively good performance and resource behaviour due to the implemented design.,Non-Security Requirement
+98,The system shall employ good coding principles like loose coupling of modules for easy maintainance.,Maintainability
+98,The system shall be transferable to another platform with ease.,Non-Security Requirement
+98,The system’s hashing module shall use SHA-2 algorithm .,Non-Security Requirement
+99,"The system shall have inputs of WAVE audio file, message text, public key and private key. Functionality",Non-Security Requirement
+99,The system shall process all inputs to produce a WAVE audio file  Functionality,Non-Security Requirement
+99,The system shall produce encrypted payload and the message signature.,Confidentiality
+99,The system shall be expected to be responsive enough to show no perceived lag during file loading and information entry.,Non-Security Requirement
+99,The system shall not experience slowdowns during input/output and computationally intensive tasks such as encryption and embedding or extraction.,Non-Security Requirement
+99,The system shall have a clutter-free interface with well labelled buttons and selection components.,Non-Security Requirement
+99,The system shall ensure that each private key has to be encrypted with a password to keep it secure.,Confidentiality
+99,The system shall ensure that the public key is left open and accessible to the public domain.,Availability
+100,The system shall be able to detect fraudulent transactions in rea-time.,Intrusion Detection
+100,The system shall be able to store transaction information .,Non-Security Requirement
+100,The system shall be able to send email and sms alerts of fraudulent transactions.,Non-Security Requirement
+100,The system shall be simple and user-friendly.,Non-Security Requirement
+100,The system shall allow for error recovery.,Survivability
+100,The system shall have a self-explanatory user interface.,Non-Security Requirement
+100,The system shall be fast with only an acceptable lag when multiple tasks are being processed.,Non-Security Requirement
+100,"The system shall ensure that sensitive information of transaction details should be hashed in the database, in case of a data breach.",Confidentiality
+100,The system shall enforce that all users login before they can access the system.,Authentication
+100,The system shall offer error handling capabilities.,Survivability
+100,The system shall enable authorised reversal of actions.,Integrity
+101,The system shall maintain information on log in and log out for accountability.,Auditing
+101,"The system shall offer compression ability so as to save data usage, time and storage space and also decompression option for the file to be presentable or readable to the end user.",Non-Security Requirement
+101,The system shall enable encryption and decryption capabilities to protect files.,Confidentiality
+101,The system shall allow file type filtering to avoid the overloading of the normal flow information with unnecessary files.,Immunity
+101,The system shall process files to be moved over to the other end of a communication channel that is from one machine to the other.,Non-Security Requirement
+101,The system shall be lightweight,Non-Security Requirement
+101,The system shall be simple and easy to maintain.,Maintainability
+101,The system executable shall be deployable on any platform.,Non-Security Requirement
+102,The system shall be installed in every employee’s mobile phone device to monitor the device apps and record the activities on the device.,Non-Security Requirement
+102,The system shall analyse the captured activities and then give a notification to the system administrator by uploading the information on the web.,Non-Security Requirement
+102,The system shall enable the systems administrator to log on to the website in order to view the notification messages.,Authorization
+102,The system shall be reliable and compatible with any hardware and software compatible with Android devices.,Non-Security Requirement
+103,The system shall filter harmful websites against URLs of known harmful websites.,Immunity
+103,"The system shall collect and analyse data that the child is typing and if it captures certain keywords or a continuous sequence of expletive, it should send an alert through text to the parent.",Auditing
+103,The system shall prevent installation or removal of any applications.,Non-Security Requirement
+103,The system shall generate and send periodic logs to the parent’s smartphone.,Auditing
+103,The system shall prevent any media from being sent or received using Bluetooth.,Immunity
+103,The system shall be able to generate periodic logs as well as collect and analyse data alerting parents whenever certain keywords are typed.,Auditing
+103,The system shall be up and running all the time as long as the smartphone is in use to monitor the child’s activities.,Availability
+103,The system shall run in the background and should not affect overall functioning of the smartphone.,Non-Security Requirement
+103,The system shall be ease to transfer from one platform to another.,Non-Security Requirement
+103,The system shall be able to adapt as new URLs and websites are added to those filtered as they emerge.,Maintainability
+103,The system shall provide guidance to the parent on how to use it.,Non-Security Requirement
+104,The system shall allow a user who has a Twitter account to create an application to access tokens.,Authentication
+104,The system shall be able to connect to Twitter Streaming API.,Non-Security Requirement
+104,The system shall be able to extract raw data from Twitter in real-time.,Non-Security Requirement
+104,The system shall be able to pre-process the unstructured data into meaningful information and match with the existing keywords in the database.,Non-Security Requirement
+104,The system shall apply a classification algorithm to classify processed tweets matching with the labelled tweets in the tweets corpus.,Non-Security Requirement
+104,The system shall be used by the government officials to bring relevant information to the user unlike the normal web search.,Non-Security Requirement
+104,The system shall be reliably used on any devices that meet hardware and software requirements stated.,Non-Security Requirement
+104,The system shall be scalable and able to handle growth in data flow leveraging the Twitter API capabilities.,Maintainability
+104,The system shall be compatible with all operating systems without demanding too many resources.,Non-Security Requirement
+104,The system shall ensure the database containing keywords shall be protected against SQL Injection,Immunity
+105,The system shall be capable of Malware detection and classify of both known and unknown Malware into their respective families.,Intrusion Detection
+105,The system shall be able to detect and combat both existing and new Malware.,Intrusion Detection
+105,The system shall have a data collection process allowing for benign and malicious data to be collected and submitted into the system for Malware detection.,Non-Security Requirement
+105,The system shall have an analyser which will execute the Malware files to inspect the type,Auditing
+105,The system’s Malware analyser shall send all the files and their logs to the main server at the end of the analysis process,Non-Security Requirement
+105,The system’s classification process shall classify identified Malware into its respective families.,Non-Security Requirement
+105,The system’s classification process shall generate a report of what the effects of the malware activity during execution.,Non-Security Requirement
+105,The system’s classification process shall be developed with dependability in mind so as to produce accurate results through reduced margin of false negatives and false positives.,Non-Security Requirement
+105,The system shall be maintainable as it is built with three modules with commands that avoid violating coding principles,Maintainability
+105,The system services shall be accessible offline since it will be a desktop application.,Non-Security Requirement
